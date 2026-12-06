@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="sqlite-transit-sync 横幅">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -348,7 +348,7 @@ sequenceDiagram
 本模块负责数据库完整性与合并（`sync.database`）。两者均可
 独立运行，也可组合成
 [ellmos-ai](https://github.com/ellmos-ai) 系列的工具栈——参见
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) 目录。它在该
+[open201miles/stacks](https://github.com/open201miles/stacks) 目录。它在该
 工具包中的职责是：不通过文件同步传输正在使用的 SQLite，只传输通过清单和 SQLite 完整性检查的快照，以及
 由应用选择的合并策略。
 
@@ -924,22 +924,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | 仓库 | 方向 / 领域 | 描述 |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | 文件同步传输区 | 强健的本地优先文件传输配套工具（`sync.files`），用于承载传输区域。 |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | 政策注册表 | 基于密码学的政策评估与能力边界约束型 Agent 执行。 |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | 系统拓扑 | 系统漂移检查、同步传输区健康审计与拓扑验证。 |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | 锁管理 | 多 Agent 并发协调器，支持协作式锁和死锁检测。 |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | 任务跟踪 | 无需外部服务器依赖的本地优先工单与里程碑跟踪。 |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | 进程桥接 | 为 LLM 工具管理子进程、隔离标准输入/输出并监督进程。 |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | 长期记忆 | 用于 LLM 交互的持久化记忆与上下文钩子。 |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | 工作流自动化 | 事件驱动的流水线拦截与自动化生命周期钩子。 |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | 面向工具、模型、工具栈和子 Agent 的统一编排网关。 |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | 具备审计日志和边界强制机制的安全、强化型文件系统操作。 |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | 提供高级代码分析、AST 转换和导入诊断的 MCP 服务器。 |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | 政策注册表 | 基于密码学的政策评估与能力边界约束型 Agent 执行。 |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | 系统拓扑 | 系统漂移检查、同步传输区健康审计与拓扑验证。 |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | 锁管理 | 多 Agent 并发协调器，支持协作式锁和死锁检测。 |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | 任务跟踪 | 无需外部服务器依赖的本地优先工单与里程碑跟踪。 |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | 进程桥接 | 为 LLM 工具管理子进程、隔离标准输入/输出并监督进程。 |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | 长期记忆 | 用于 LLM 交互的持久化记忆与上下文钩子。 |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | 工作流自动化 | 事件驱动的流水线拦截与自动化生命周期钩子。 |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | 面向工具、模型、工具栈和子 Agent 的统一编排网关。 |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | 具备审计日志和边界强制机制的安全、强化型文件系统操作。 |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | 提供高级代码分析、AST 转换和导入诊断的 MCP 服务器。 |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | 自动化引擎 | 基于本地事件溯源的自动化流水线，采用投影式执行。 |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | 开发者工作台 | 用于管理项目、环境和多仓库工作流的桌面 GUI。 |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | 代码管理 | 本地优先的代码库与 AST 模式索引。 |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | 文档 OCR | 带 OCR 层的可搜索 PDF 转换；本指南不评估其网络或隐私行为。 |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | 伞形组织入口 | 面向所有开源 bricks 的元仓库与总览文档。 |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Agent 作业与进程生命周期 | 管理本地作业文件并启动或检查 Agent 进程状态；这不同于 SQLite 快照验证与行级合并。 |
+| [open201miles/coma](https://github.com/open201miles/coma) | Agent 作业与进程生命周期 | 管理本地作业文件并启动或检查 Agent 进程状态；这不同于 SQLite 快照验证与行级合并。 |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

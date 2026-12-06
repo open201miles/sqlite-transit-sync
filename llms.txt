@@ -166,10 +166,10 @@ cleanup_plan = sync.cleanup(keep_days=7, keep_per_node=10)
 - **Projection contracts**: `PROJECTION_CONTRACTS.md` / `PROJECTION_CONTRACTS_de.md`
 - **Bundled allowlists**: `sqlite_transit_sync/projection-contracts/*.json`
 - **Synthetic recipes**: `tests/fixtures/projections/*.json`
-- **Repository**: [ellmos-ai/sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync)
+- **Repository**: [open201miles/sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync)
 - **License & Inventory**: `THIRD_PARTY_LICENSES.md` (MIT, Zero-Runtime-Dependencies)
 - **Marketing & Discoverability**: `MARKETING-LOG.txt` (personas, search queries, implemented behavior and limits)
 - **File Transport Companion**: [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master)
-- **Ecosystem Catalog**: [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks)
+- **Ecosystem Catalog**: [open201miles/stacks](https://github.com/open201miles/stacks)
 - **Main Organization**: [dev-bricks](https://github.com/dev-bricks)
-- **Related project — COMA**: [ellmos-ai/coma](https://github.com/ellmos-ai/coma) — local job-file handling and agent process start/status tools, separate from this repository’s SQLite snapshot and row-merge flow.
+- **Related project — COMA**: [open201miles/coma](https://github.com/open201miles/coma) — local job-file handling and agent process start/status tools, separate from this repository’s SQLite snapshot and row-merge flow.

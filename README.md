@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Sqlite Transit Sync banner">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -350,7 +350,7 @@ same module family: sync-master owns file transport (`sync.files`), this
 module owns database integrity and merging (`sync.database`). Both work
 standalone or composed into stacks from the
 [ellmos-ai](https://github.com/ellmos-ai) family — see the
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) catalog. Its role in
+[open201miles/stacks](https://github.com/open201miles/stacks) catalog. Its role in
 that toolkit: no live SQLite over file-sync — only snapshots that pass manifest and SQLite integrity checks, plus
 application-selectable merge policies.
 
@@ -950,22 +950,22 @@ See [ARCHITECTURE.md](ARCHITECTURE.md), [README_de.md](README_de.md) and
 | Repository | Focus / Domain | Description |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | File Sync Yard | Robust local-first file transport companion (`sync.files`) powering transit zones. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Policy Registry | Cryptographic policy evaluation and capability-bound agent execution. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | System Topology | System drift inspection, sync yard health auditing, and topology validation. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Lock Management | Multi-agent concurrency coordinator with cooperative locking and deadlock detection. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Task Tracking | Local-first ticket and milestone tracking without external server dependencies. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Process Bridge | Subprocess management, stdio isolation, and process supervision for LLM tools. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Long-Term Memory | Persistent memory and context hooks for LLM interactions. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow Automation | Event-driven pipeline interception and automated lifecycle hooks. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | Unified orchestration gateway for tools, models, stacks, and subagents. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | Safe, hardened file system operations with audit logs and boundary enforcement. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | High-level code analysis, AST transformations, and import diagnostic MCP server. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Policy Registry | Cryptographic policy evaluation and capability-bound agent execution. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | System Topology | System drift inspection, sync yard health auditing, and topology validation. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Lock Management | Multi-agent concurrency coordinator with cooperative locking and deadlock detection. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Task Tracking | Local-first ticket and milestone tracking without external server dependencies. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Process Bridge | Subprocess management, stdio isolation, and process supervision for LLM tools. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Long-Term Memory | Persistent memory and context hooks for LLM interactions. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Workflow Automation | Event-driven pipeline interception and automated lifecycle hooks. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | Unified orchestration gateway for tools, models, stacks, and subagents. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | Safe, hardened file system operations with audit logs and boundary enforcement. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | High-level code analysis, AST transformations, and import diagnostic MCP server. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Automation Engine | Local event-sourced automation pipeline with projection-based execution. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Developer Cockpit | Desktop GUI for managing projects, environments, and multi-repo workflows. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Code Management | Local-first code library and AST pattern index. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | Document OCR | Searchable PDF conversion with an OCR layer; this guide does not assess its network or privacy behavior. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Umbrella Hub | Meta-repository and umbrella documentation for all open-source bricks. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Agent job and process lifecycle | Manages local job files and starts or checks agent process status; a separate concern from SQLite snapshot verification and row-level merge. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Agent job and process lifecycle | Manages local job files and starts or checks agent process status; a separate concern from SQLite snapshot verification and row-level merge. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="شعار Sqlite Transit Sync">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -334,7 +334,7 @@ sequenceDiagram
 <a id="what-it-provides"></a><a id="core-capabilities"></a><a id="part-of-the-ellmos-stack-family"></a>
 ## 7. القدرات الأساسية والميزات المنفصلة
 
-تعتبر `sqlite-transit-sync` رفيقاً لـ [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) في نفس عائلة الوحدات: يمتلك sync-master نقل الملفات (`sync.files`)، بينما تمتلك هذه الوحدة سلامة قاعدة البيانات والدمج (`sync.database`). يعمل كلاهما بشكل مستقل أو مدمجاً في حزم من عائلة [ellmos-ai](https://github.com/ellmos-ai) — انظر دليل [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). دورها في تلك الحزمة: لا يتم تشغيل SQLite الحي عبر مزامنة الملفات — فقط اللقطات التي تجتاز فحوصات البيان وسلامة SQLite، بالإضافة إلى سياسات الدمج القابلة للاختيار من قبل التطبيق.
+تعتبر `sqlite-transit-sync` رفيقاً لـ [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) في نفس عائلة الوحدات: يمتلك sync-master نقل الملفات (`sync.files`)، بينما تمتلك هذه الوحدة سلامة قاعدة البيانات والدمج (`sync.database`). يعمل كلاهما بشكل مستقل أو مدمجاً في حزم من عائلة [ellmos-ai](https://github.com/ellmos-ai) — انظر دليل [open201miles/stacks](https://github.com/open201miles/stacks). دورها في تلك الحزمة: لا يتم تشغيل SQLite الحي عبر مزامنة الملفات — فقط اللقطات التي تجتاز فحوصات البيان وسلامة SQLite، بالإضافة إلى سياسات الدمج القابلة للاختيار من قبل التطبيق.
 
 ### القدرات الرئيسية
 
@@ -774,22 +774,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | المستودع | التركيز / النطاق | الوصف |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | ساحة مزامنة الملفات | رفيق قوي لنقل الملفات محلياً أولاً (`sync.files`) يدعم مناطق النقل. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | سجل السياسات | تقييم السياسات التشفيرية وتنفيذ الوكلاء المرتبط بالقدرات. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | طوبولوجيا النظام | فحص انحراف النظام، وتدقيق صحة ساحة المزامنة، والتحقق من الطوبولوجيا. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | إدارة الأقفال | منسق التزامن متعدد الوكلاء مع القفل التعاوني واكتشاف الجمود. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | تتبع المهام | تتبع التذاكر والمراحل الرئيسية محلياً أولاً دون تبعيات خوادم خارجية. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | جسر العمليات | إدارة العمليات الفرعية، وعزل stdio، والإشراف على العمليات لأدوات نماذج اللغة. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | الذاكرة طويلة المدى | خطافات ذاكرة وسياق دائمة لتفاعلات نماذج اللغة الكبيرة. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | أتمتة سير العمل | اعتراض خطوط الأنابيب القائمة على الأحداث وخطافات دورة الحياة المؤتمتة. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | مركز التحكم MCP | بوابة تنسيق موحدة للأدوات والنماذج والحزم والوكلاء الفرعيين. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | قائد الملفات MCP | عمليات آمنة ومحصنة لنظام الملفات مع سجلات تدقيق وإنفاذ الحدود. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | قائد الكود MCP | تحليل عالي المستوى للكود، وتحويلات شجرة الإعراب المجردة (AST)، وخادم MCP لتشخيص الاستيراد. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | سجل السياسات | تقييم السياسات التشفيرية وتنفيذ الوكلاء المرتبط بالقدرات. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | طوبولوجيا النظام | فحص انحراف النظام، وتدقيق صحة ساحة المزامنة، والتحقق من الطوبولوجيا. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | إدارة الأقفال | منسق التزامن متعدد الوكلاء مع القفل التعاوني واكتشاف الجمود. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | تتبع المهام | تتبع التذاكر والمراحل الرئيسية محلياً أولاً دون تبعيات خوادم خارجية. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | جسر العمليات | إدارة العمليات الفرعية، وعزل stdio، والإشراف على العمليات لأدوات نماذج اللغة. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | الذاكرة طويلة المدى | خطافات ذاكرة وسياق دائمة لتفاعلات نماذج اللغة الكبيرة. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | أتمتة سير العمل | اعتراض خطوط الأنابيب القائمة على الأحداث وخطافات دورة الحياة المؤتمتة. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | مركز التحكم MCP | بوابة تنسيق موحدة للأدوات والنماذج والحزم والوكلاء الفرعيين. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | قائد الملفات MCP | عمليات آمنة ومحصنة لنظام الملفات مع سجلات تدقيق وإنفاذ الحدود. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | قائد الكود MCP | تحليل عالي المستوى للكود، وتحويلات شجرة الإعراب المجردة (AST)، وخادم MCP لتشخيص الاستيراد. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | محرك الأتمتة | خط أنابيب أتمتة محلي قائم على الأحداث مع تنفيذ مستند إلى الإسقاطات. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | مقصورة المطور | واجهة مستخدم رسومية لسطح المكتب لإدارة المشاريع والبيئات وسير العمل متعدد المستودعات. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | إدارة الكود | مكتبة كود محلية أولاً وفهرس لأنماط شجرة الإعراب المجردة (AST). |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | التعرف الضوئي على المستندات | تحويل ملفات PDF إلى صيغة قابلة للبحث مع طبقة OCR؛ لا يقيّم هذا الدليل سلوك الشبكة أو الخصوصية الخاص به. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | المظلة الجامعة | مستودع وصفي وتوثيق شامل لجميع لبنات البناء مفتوحة المصدر. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | دورة حياة مهام وعمليات الوكلاء | يدير ملفات المهام المحلية ويبدأ أو يفحص حالة عمليات الوكيل؛ وهو شأن منفصل عن التحقق من لقطات SQLite ودمج الصفوف. |
+| [open201miles/coma](https://github.com/open201miles/coma) | دورة حياة مهام وعمليات الوكلاء | يدير ملفات المهام المحلية ويبدأ أو يفحص حالة عمليات الوكيل؛ وهو شأن منفصل عن التحقق من لقطات SQLite ودمج الصفوف. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

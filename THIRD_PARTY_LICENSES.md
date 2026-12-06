@@ -1,6 +1,6 @@
 # Third-Party Licenses & Project-Maintained Dependency Inventory
 
-> **Project:** `ellmos-ai/sqlite-transit-sync`<br>
+> **Project:** `open201miles/sqlite-transit-sync`<br>
 > **Inventory Record Date (project-maintained):** 2026-10-02 (earlier recorded dates: 2026-09-23, 2026-09-11)<br>
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Plain-Text Inventory Copy:** [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)<br>

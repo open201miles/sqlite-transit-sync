@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Баннер Sqlite Transit Sync">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -373,7 +373,7 @@ sequenceDiagram
 а этот модуль — за целостность базы данных и слияние (`sync.database`). Оба
 модуля можно использовать отдельно или в составе стеков семейства
 [ellmos-ai](https://github.com/ellmos-ai) — см. каталог
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). Назначение модуля в
+[open201miles/stacks](https://github.com/open201miles/stacks). Назначение модуля в
 этом наборе: не передавать работающую SQLite через файловую синхронизацию —
 только снимки, прошедшие проверку манифеста и целостности SQLite, а также
 политики слияния, выбираемые приложением.
@@ -1013,22 +1013,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | Репозиторий | Назначение / область | Описание |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | Площадка файлового обмена | Дополняющий транспорт файлов local-first (`sync.files`), обслуживающий зоны transit. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Реестр политик | Криптографическая оценка политик и выполнение агентских действий в рамках заданных возможностей. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | Топология системы | Проверка расхождений системы, аудит состояния площадки синхронизации и проверка топологии. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Управление блокировками | Координатор взаимодействия нескольких агентов с совместными блокировками и обнаружением взаимоблокировок. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Отслеживание задач | Локальное отслеживание задач и этапов без внешней зависимости от сервера. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Связь с процессами | Управление подпроцессами, изоляция stdio и контроль процессов для инструментов LLM. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Долговременная память | Постоянное хранение памяти и контекстные хуки для взаимодействий с LLM. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Автоматизация рабочих процессов | Перехват событийных конвейеров и автоматические хуки жизненного цикла. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP центра управления | Единый шлюз оркестрации инструментов, моделей, стеков и субагентов. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP File Commander | Безопасные усиленные операции с файловой системой, журналы аудита и контроль границ. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | MCP Code Commander | Расширенный анализ кода, AST-преобразования и диагностика импортов через MCP-сервер. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Реестр политик | Криптографическая оценка политик и выполнение агентских действий в рамках заданных возможностей. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | Топология системы | Проверка расхождений системы, аудит состояния площадки синхронизации и проверка топологии. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Управление блокировками | Координатор взаимодействия нескольких агентов с совместными блокировками и обнаружением взаимоблокировок. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Отслеживание задач | Локальное отслеживание задач и этапов без внешней зависимости от сервера. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Связь с процессами | Управление подпроцессами, изоляция stdio и контроль процессов для инструментов LLM. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Долговременная память | Постоянное хранение памяти и контекстные хуки для взаимодействий с LLM. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Автоматизация рабочих процессов | Перехват событийных конвейеров и автоматические хуки жизненного цикла. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP центра управления | Единый шлюз оркестрации инструментов, моделей, стеков и субагентов. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | MCP File Commander | Безопасные усиленные операции с файловой системой, журналы аудита и контроль границ. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | MCP Code Commander | Расширенный анализ кода, AST-преобразования и диагностика импортов через MCP-сервер. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Средство автоматизации | Локальный событийный конвейер автоматизации с выполнением на основе проекций. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Панель разработчика | Настольный интерфейс для управления проектами, средами и рабочими процессами нескольких репозиториев. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Управление кодом | Локальная библиотека кода и индекс шаблонов AST. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | OCR документов | Преобразование PDF в файл с текстовым слоем OCR; это руководство не оценивает поведение продукта в сети или в отношении конфиденциальности. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Зонтичный проект | Мета-репозиторий и общая документация всех open-source bricks. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Жизненный цикл задач и процессов агентов | Управляет локальными файлами заданий и запускает процессы агентов или проверяет их состояние; это отдельная задача, не связанная с проверкой снимков SQLite и слиянием строк. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Жизненный цикл задач и процессов агентов | Управляет локальными файлами заданий и запускает процессы агентов или проверяет их состояние; это отдельная задача, не связанная с проверкой снимков SQLite и слиянием строк. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

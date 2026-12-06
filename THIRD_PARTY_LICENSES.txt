@@ -4,7 +4,7 @@ THIRD-PARTY LICENSE AND DEPENDENCY INVENTORY — sqlite-transit-sync
 Inventory record updated (project-maintained): 2026-10-02 (earlier recorded entries: 2026-09-23; first entry: 2026-09-11)
 Produkt: sqlite-transit-sync (Version 0.4.0)
 Lizenztyp: Open Source (MIT License)
-Repository: https://github.com/ellmos-ai/sqlite-transit-sync
+Repository: https://github.com/open201miles/sqlite-transit-sync
 Attribution Notice: NOTICE (Lukas Geiger / ellmos-ai / open-bricks)
 Prozessrechte: Der Prozess übernimmt die Betriebssystemrechte seines Aufrufers; das Modul erzwingt keinen Standardbenutzermodus.
 

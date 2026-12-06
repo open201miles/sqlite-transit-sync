@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Sqlite Transit Sync banner">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -346,7 +346,7 @@ La siguiente matriz recoge diez invariantes del proyecto, el comportamiento impl
 <a id="7-core-capabilities--decoupled-features"></a>
 ## 7. Capacidades básicas y funciones desacopladas
 
-`sqlite-transit-sync` complementa a [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) dentro de la misma familia de módulos: sync-master se ocupa del transporte de archivos (`sync.files`); este módulo, de la integridad y combinación de bases de datos (`sync.database`). Ambos pueden funcionar por separado o componerse en stacks de la familia [ellmos-ai](https://github.com/ellmos-ai); véase el catálogo de [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). Su función en ese conjunto de herramientas: no transmitir bases SQLite activas mediante sincronización de archivos, sino únicamente instantáneas que superen las comprobaciones de integridad del manifiesto y de SQLite, junto con políticas de combinación seleccionables por la aplicación.
+`sqlite-transit-sync` complementa a [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) dentro de la misma familia de módulos: sync-master se ocupa del transporte de archivos (`sync.files`); este módulo, de la integridad y combinación de bases de datos (`sync.database`). Ambos pueden funcionar por separado o componerse en stacks de la familia [ellmos-ai](https://github.com/ellmos-ai); véase el catálogo de [open201miles/stacks](https://github.com/open201miles/stacks). Su función en ese conjunto de herramientas: no transmitir bases SQLite activas mediante sincronización de archivos, sino únicamente instantáneas que superen las comprobaciones de integridad del manifiesto y de SQLite, junto con políticas de combinación seleccionables por la aplicación.
 
 <a id="key-capabilities"></a>
 ### Capacidades clave
@@ -823,22 +823,22 @@ Véanse [ARCHITECTURE.md](ARCHITECTURE.md), [README_de.md](README_de.md) y [SECU
 | Repositorio | Área / dominio | Descripción |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | Área de sincronización de archivos | Complemento robusto de transporte de archivos local-first (`sync.files`) que proporciona las zonas de tránsito. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Registro de políticas | Evaluación criptográfica de políticas y ejecución de agentes vinculada a capacidades. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | Topología del sistema | Inspección de desviaciones del sistema, auditoría del estado del área de sincronización y validación de topología. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Gestión de bloqueos | Coordinador de concurrencia multiagente con bloqueos cooperativos y detección de interbloqueos. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Seguimiento de tareas | Seguimiento local de tareas e hitos sin depender de un servidor externo. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Puente de procesos | Gestión de subprocesos, aislamiento de stdio y supervisión de procesos para herramientas LLM. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Memoria a largo plazo | Memoria persistente y ganchos de contexto para interacciones con LLM. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Automatización de flujos de trabajo | Interceptación de eventos y ganchos automatizados del ciclo de vida. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP de Control Center | Puerta de enlace de orquestación unificada para herramientas, modelos, stacks y subagentes. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP de File Commander | Operaciones seguras y reforzadas del sistema de archivos, con registros de auditoría y límites de uso. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | MCP de Code Commander | Análisis de alto nivel del código, transformaciones AST y diagnóstico de importaciones. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Registro de políticas | Evaluación criptográfica de políticas y ejecución de agentes vinculada a capacidades. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | Topología del sistema | Inspección de desviaciones del sistema, auditoría del estado del área de sincronización y validación de topología. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Gestión de bloqueos | Coordinador de concurrencia multiagente con bloqueos cooperativos y detección de interbloqueos. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Seguimiento de tareas | Seguimiento local de tareas e hitos sin depender de un servidor externo. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Puente de procesos | Gestión de subprocesos, aislamiento de stdio y supervisión de procesos para herramientas LLM. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Memoria a largo plazo | Memoria persistente y ganchos de contexto para interacciones con LLM. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Automatización de flujos de trabajo | Interceptación de eventos y ganchos automatizados del ciclo de vida. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP de Control Center | Puerta de enlace de orquestación unificada para herramientas, modelos, stacks y subagentes. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | MCP de File Commander | Operaciones seguras y reforzadas del sistema de archivos, con registros de auditoría y límites de uso. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | MCP de Code Commander | Análisis de alto nivel del código, transformaciones AST y diagnóstico de importaciones. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Motor de automatización | Canalización de automatización local basada en eventos con proyecciones. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Cabina de desarrollo | Aplicación de escritorio para gestionar proyectos, entornos y flujos de trabajo con varios repositorios. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Gestión de código | Biblioteca de código local-first e índice de patrones AST. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | OCR de PDF | Conversión de PDF con una capa OCR; esta guía no evalúa su comportamiento de red o privacidad. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Centro general | Centro de documentación y coordinación para todos los componentes de código abierto. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Ciclo de vida de trabajos y procesos de agentes | Gestiona archivos locales de trabajos e inicia o comprueba el estado de procesos; es una función separada de la verificación de instantáneas SQLite y de la combinación a nivel de fila. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Ciclo de vida de trabajos y procesos de agentes | Gestiona archivos locales de trabajos e inicia o comprueba el estado de procesos; es una función separada de la verificación de instantáneas SQLite y de la combinación a nivel de fila. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 
