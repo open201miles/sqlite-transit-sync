@@ -127,7 +127,7 @@ push was performed, so the foreign remote history remains untouched.
 | **Responsible** | Lukas Geiger (@lukisch) |
 | **Review Date** | 2026-07-23 |
 | **Decision** | UNLOCKED |
-| **Remarks** | Neutral extraction from BACH ProSync, no user-specific dependencies. Published as `ellmos-ai/sqlite-transit-sync`; its companion module remains `dev-bricks/sync-master`. |
+| **Remarks** | Neutral extraction from BACH ProSync, no user-specific dependencies. Published as `open201miles/sqlite-transit-sync`; its companion module remains `dev-bricks/sync-master`. |
 
 ---
 

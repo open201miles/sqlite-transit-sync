@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="SQLite Transit Sync のバナー">
 
-[![継続的インテグレーション (CI)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![継続的インテグレーション (CI)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![バージョン](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![テスト](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![確認日: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![ライセンス一覧: テキスト版](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![クレジット: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![マーケティングログ: 有効](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![エコシステム: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![統括組織: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -338,7 +338,7 @@ sequenceDiagram
 `sqlite-transit-sync` は同じモジュール群に属する
 [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) の関連ツールです。sync-masterはファイル転送（`sync.files`）を担い、このモジュールはデータベースの整合性検証とマージ（`sync.database`）を担います。どちらも単独で使えるほか、
 [ellmos-ai](https://github.com/ellmos-ai) ファミリーのスタックに組み込めます。カタログは
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) を参照してください。このツール群での役割は、稼働中のSQLiteをファイル同期に流さず、マニフェストとSQLiteの整合性検証に合格したスナップショットだけを扱い、アプリケーションが選ぶマージポリシーを適用することです。
+[open201miles/stacks](https://github.com/open201miles/stacks) を参照してください。このツール群での役割は、稼働中のSQLiteをファイル同期に流さず、マニフェストとSQLiteの整合性検証に合格したスナップショットだけを扱い、アプリケーションが選ぶマージポリシーを適用することです。
 
 ### 主な機能
 
@@ -786,22 +786,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | リポジトリ | 分野 | 説明 |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | ファイル同期yard | 転送領域を支える、ローカル優先の関連ファイル転送ツール（`sync.files`）。 |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | ポリシーレジストリ | 暗号学的なポリシー評価と、権限を限定したエージェント実行。 |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | システム構成 | システムの差異、同期yardの健全性、構成トポロジーを検査。 |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | ロック管理 | 協調ロックとデッドロック検出を備えた、マルチエージェント向け並行処理コーディネーター。 |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | タスク管理 | 外部サーバーに依存しない、ローカル優先のチケット・マイルストーン管理。 |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | プロセスブリッジ | LLMツール向けのサブプロセス管理、stdio分離、プロセス監視。 |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | 長期記憶 | LLMとの対話向けの永続メモリとコンテキストフック。 |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | ワークフロー自動化 | イベント駆動のパイプライン介入とライフサイクルフックの自動化。 |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | ツール、モデル、スタック、サブエージェントを統合するオーケストレーションゲートウェイ。 |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | 監査ログと境界制御を備えた、安全性を強化したファイルシステム操作。 |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | 高度なコード解析、AST変換、import診断を行うMCPサーバー。 |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | ポリシーレジストリ | 暗号学的なポリシー評価と、権限を限定したエージェント実行。 |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | システム構成 | システムの差異、同期yardの健全性、構成トポロジーを検査。 |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | ロック管理 | 協調ロックとデッドロック検出を備えた、マルチエージェント向け並行処理コーディネーター。 |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | タスク管理 | 外部サーバーに依存しない、ローカル優先のチケット・マイルストーン管理。 |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | プロセスブリッジ | LLMツール向けのサブプロセス管理、stdio分離、プロセス監視。 |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | 長期記憶 | LLMとの対話向けの永続メモリとコンテキストフック。 |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | ワークフロー自動化 | イベント駆動のパイプライン介入とライフサイクルフックの自動化。 |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | ツール、モデル、スタック、サブエージェントを統合するオーケストレーションゲートウェイ。 |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | 監査ログと境界制御を備えた、安全性を強化したファイルシステム操作。 |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | 高度なコード解析、AST変換、import診断を行うMCPサーバー。 |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | 自動化エンジン | 投影ベースの実行を行う、ローカルなイベントソーシング型自動化パイプライン。 |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | 開発者コックピット | プロジェクト、環境、複数リポジトリの作業を管理するデスクトップGUI。 |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | コード管理 | ローカル優先のコードライブラリとASTパターン索引。 |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | 文書OCR | OCRレイヤーを加えて検索可能なPDFに変換します。このガイドではネットワーク動作やプライバシー動作を評価していません。 |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | 統括ハブ | すべてのオープンソースbricksをまとめるメタリポジトリと総合ドキュメント。 |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | エージェントのジョブとプロセスのライフサイクル | ローカルのジョブファイルを管理し、エージェントプロセスを起動または状態確認します。SQLiteスナップショットの検証や行単位マージとは別の役割です。 |
+| [open201miles/coma](https://github.com/open201miles/coma) | エージェントのジョブとプロセスのライフサイクル | ローカルのジョブファイルを管理し、エージェントプロセスを起動または状態確認します。SQLiteスナップショットの検証や行単位マージとは別の役割です。 |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 
