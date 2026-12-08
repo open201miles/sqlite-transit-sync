@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Sqlite Transit Sync बैनर">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -334,7 +334,7 @@ sequenceDiagram
 <a id="what-it-provides"></a><a id="core-capabilities"></a><a id="part-of-the-ellmos-stack-family"></a>
 ## 7. मुख्य क्षमताएँ और स्वतंत्र सुविधाएँ
 
-`sqlite-transit-sync` समान मॉड्यूल परिवार में [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) का एक साथी है: sync-master फ़ाइल ट्रांसपोर्ट (`sync.files`) का मालिक है, यह मॉड्यूल डेटाबेस अखंडता और विलय (`sync.database`) का मालिक है। दोनों स्टैंडअलोन काम करते हैं या [ellmos-ai](https://github.com/ellmos-ai) परिवार से स्टैक में रचे जाते हैं — [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) कैटलॉग देखें। उस टूलकिट में इसकी भूमिका: फ़ाइल-सिंक पर कोई लाइव SQLite नहीं — केवल वे स्नैपशॉट जो मेनिफेस्ट और SQLite अखंडता जांच पास करते हैं, साथ ही एप्लिकेशन-चयन योग्य मर्ज नीतियां।
+`sqlite-transit-sync` समान मॉड्यूल परिवार में [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) का एक साथी है: sync-master फ़ाइल ट्रांसपोर्ट (`sync.files`) का मालिक है, यह मॉड्यूल डेटाबेस अखंडता और विलय (`sync.database`) का मालिक है। दोनों स्टैंडअलोन काम करते हैं या [ellmos-ai](https://github.com/ellmos-ai) परिवार से स्टैक में रचे जाते हैं — [open201miles/stacks](https://github.com/open201miles/stacks) कैटलॉग देखें। उस टूलकिट में इसकी भूमिका: फ़ाइल-सिंक पर कोई लाइव SQLite नहीं — केवल वे स्नैपशॉट जो मेनिफेस्ट और SQLite अखंडता जांच पास करते हैं, साथ ही एप्लिकेशन-चयन योग्य मर्ज नीतियां।
 
 ### प्रमुख क्षमताएँ
 
@@ -774,22 +774,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | रिपॉजिटरी | फोकस / डोमेन | विवरण |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | फ़ाइल सिंक यार्ड | ट्रांजिट ज़ोन को शक्ति प्रदान करने वाला मजबूत लोकल-फर्स्ट फ़ाइल ट्रांसपोर्ट साथी (`sync.files`)। |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | नीति रजिस्ट्री | क्रिप्टोग्राफ़िक नीति मूल्यांकन और क्षमता-बाध्य एजेंट निष्पादन। |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | सिस्टम टोपोलॉजी | सिस्टम बहाव निरीक्षण, सिंक यार्ड स्वास्थ्य ऑडिटिंग और टोपोलॉजी सत्यापन। |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | लॉक प्रबंधन | सहकारी लॉकिंग और डेडलॉक पहचान के साथ मल्टी-एजेंट समवर्ती समन्वयक। |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | टास्क ट्रैकिंग | बाहरी सर्वर निर्भरता के बिना स्थानीय-पहला टिकट और मील का पत्थर ट्रैकिंग। |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | प्रक्रिया ब्रिज | सबप्रोसेस प्रबंधन, stdio अलगाव, और LLM उपकरणों के लिए प्रक्रिया पर्यवेक्षण। |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | दीर्घकालिक स्मृति | LLM इंटरैक्शन के लिए लगातार मेमोरी और संदर्भ हुक। |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | वर्कफ़्लो स्वचालन | घटना-संचालित पाइपलाइन अवरोधन और स्वचालित जीवनचक्र हुक। |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | नियंत्रण केंद्र MCP | उपकरण, मॉडल, स्टैक और सबएजेंट के लिए एकीकृत ऑर्केस्ट्रेशन गेटवे। |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | फ़ाइल कमांडर MCP | ऑडिट लॉग और सीमा प्रवर्तन के साथ सुरक्षित, कठोर फ़ाइल सिस्टम संचालन। |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | कोड कमांडर MCP | उच्च स्तरीय कोड विश्लेषण, AST परिवर्तन और आयात नैदानिक MCP सर्वर। |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | नीति रजिस्ट्री | क्रिप्टोग्राफ़िक नीति मूल्यांकन और क्षमता-बाध्य एजेंट निष्पादन। |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | सिस्टम टोपोलॉजी | सिस्टम बहाव निरीक्षण, सिंक यार्ड स्वास्थ्य ऑडिटिंग और टोपोलॉजी सत्यापन। |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | लॉक प्रबंधन | सहकारी लॉकिंग और डेडलॉक पहचान के साथ मल्टी-एजेंट समवर्ती समन्वयक। |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | टास्क ट्रैकिंग | बाहरी सर्वर निर्भरता के बिना स्थानीय-पहला टिकट और मील का पत्थर ट्रैकिंग। |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | प्रक्रिया ब्रिज | सबप्रोसेस प्रबंधन, stdio अलगाव, और LLM उपकरणों के लिए प्रक्रिया पर्यवेक्षण। |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | दीर्घकालिक स्मृति | LLM इंटरैक्शन के लिए लगातार मेमोरी और संदर्भ हुक। |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | वर्कफ़्लो स्वचालन | घटना-संचालित पाइपलाइन अवरोधन और स्वचालित जीवनचक्र हुक। |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | नियंत्रण केंद्र MCP | उपकरण, मॉडल, स्टैक और सबएजेंट के लिए एकीकृत ऑर्केस्ट्रेशन गेटवे। |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | फ़ाइल कमांडर MCP | ऑडिट लॉग और सीमा प्रवर्तन के साथ सुरक्षित, कठोर फ़ाइल सिस्टम संचालन। |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | कोड कमांडर MCP | उच्च स्तरीय कोड विश्लेषण, AST परिवर्तन और आयात नैदानिक MCP सर्वर। |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | स्वचालन इंजन | प्रोजेक्शन-आधारित निष्पादन के साथ स्थानीय घटना-स्रोत स्वचालन पाइपलाइन। |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | डेवलपर कॉकपिट | परियोजनाओं, वातावरणों और मल्टी-रेपो वर्कफ़्लोज़ के प्रबंधन के लिए डेस्कटॉप GUI। |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | कोड प्रबंधन | स्थानीय-पहला कोड पुस्तकालय और AST पैटर्न सूचकांक। |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | दस्तावेज़ OCR | OCR परत के साथ खोजने योग्य PDF रूपांतरण; यह मार्गदर्शिका इसके नेटवर्क या गोपनीयता व्यवहार का आकलन नहीं करती है। |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | अम्ब्रेला हब | सभी ओपन-सोर्स ब्रिक्स के लिए मेटा-रिपॉजिटरी और व्यापक दस्तावेज़ीकरण। |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | एजेंट कार्य और प्रक्रिया जीवनचक्र | स्थानीय कार्य फ़ाइलों का प्रबंधन करता है और एजेंट प्रक्रिया की स्थिति शुरू या जांचता है; SQLite स्नैपशॉट सत्यापन और पंक्ति-स्तरीय मर्ज से एक अलग चिंता। |
+| [open201miles/coma](https://github.com/open201miles/coma) | एजेंट कार्य और प्रक्रिया जीवनचक्र | स्थानीय कार्य फ़ाइलों का प्रबंधन करता है और एजेंट प्रक्रिया की स्थिति शुरू या जांचता है; SQLite स्नैपशॉट सत्यापन और पंक्ति-स्तरीय मर्ज से एक अलग चिंता। |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

@@ -68,7 +68,7 @@ class TestMetadata(unittest.TestCase):
             data2 = json.loads(m2_file.read_text(encoding="utf-8"))
             self.assertEqual(data2.get("version"), self._pyproject_version())
             repo = data2.get("source_of_truth", {}).get("repository")
-            self.assertEqual(repo, "https://github.com/ellmos-ai/sqlite-transit-sync")
+            self.assertEqual(repo, "https://github.com/open201miles/sqlite-transit-sync")
 
     def test_llms_txt_date_parity(self):
         """llms.txt declares a valid Last-checked date."""
@@ -89,7 +89,8 @@ class TestMetadata(unittest.TestCase):
         self.assertIn("0.4.x", content)
         self.assertIn("48 hours", content)
         self.assertIn("48 Stunden", content)
-        self.assertIn("security/advisories/new", content)
+        self.assertIn("issues/new?title=Security%20contact%20request", content)
+        self.assertIn("best-effort", content.lower())
         self.assert_no_dead_security_contacts()
 
     def assert_no_dead_security_contacts(self):
@@ -210,7 +211,7 @@ class TestMetadata(unittest.TestCase):
         readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
         readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
         for badge_fragment in [
-            "license/ellmos-ai/sqlite-transit-sync",
+            "license/open201miles/sqlite-transit-sync",
             "python-3.10",
             "platform-Windows",
             "actions/workflows/ci.yml/badge.svg",
@@ -351,7 +352,7 @@ class TestMetadata(unittest.TestCase):
         mkt = ROOT / "MARKETING-LOG.txt"
         self.assertTrue(mkt.exists(), "MARKETING-LOG.txt must exist in repo root")
         text = mkt.read_text(encoding="utf-8")
-        self.assertIn("ellmos-ai/sqlite-transit-sync", text)
+        self.assertIn("open201miles/sqlite-transit-sync", text)
         self.assertIn("PFAD B", text.upper())
         self.assertIn("DISCOVERABILITY", text.upper())
         # Personas
@@ -371,7 +372,7 @@ class TestMetadata(unittest.TestCase):
         for fname in ["README.md", "README_de.md"]:
             content = (ROOT / fname).read_text(encoding="utf-8")
             self.assertIn("dev-bricks/sync-master", content)
-            self.assertIn("ellmos-ai/stacks", content)
+            self.assertIn("open201miles/stacks", content)
             github_links = re.findall(r"https://github\.com/([a-zA-Z0-9_-]+/[a-zA-Z0-9_-]+)", content)
             unique_repos = {repo.lower() for repo in github_links}
             self.assertGreaterEqual(
@@ -660,7 +661,7 @@ class TestMetadata(unittest.TestCase):
         self.assertIn(r"C:\_Local_DEV\repos\sqlite-transit-sync", content)
         self.assertIn("T-20260920-167562623", content)
         self.assertIn("§ 521 BGB", content)
-        self.assertIn("security/advisories/new", content)
+        self.assertIn("issues/new?title=Security%20contact%20request", content)
 
     def test_ci_lifecycle_workflows_and_labels_contract(self):
         """Lifecycle workflows (auto-assign, label-sync) and canonical labels.yml must exist and be hardened."""

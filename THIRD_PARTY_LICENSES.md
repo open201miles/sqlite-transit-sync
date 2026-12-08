@@ -1,6 +1,6 @@
 # Third-Party Licenses & Project-Maintained Dependency Inventory
 
-> **Project:** `ellmos-ai/sqlite-transit-sync`<br>
+> **Project:** `open201miles/sqlite-transit-sync`<br>
 > **Inventory Record Date (project-maintained):** 2026-10-02 (earlier recorded dates: 2026-09-23, 2026-09-11)<br>
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Plain-Text Inventory Copy:** [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)<br>
@@ -162,4 +162,4 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ## Security Inquiries & Contact
 
-For questions or security disclosures regarding third-party components, consult [SECURITY.md](SECURITY.md) and use [GitHub Private Vulnerability Reporting](https://github.com/ellmos-ai/sqlite-transit-sync/security/advisories/new). There is currently no monitored security mailbox.
+For questions or security disclosures regarding third-party components, consult [SECURITY.md](SECURITY.md) and use [GitHub Security Advisories](https://github.com/open201miles/sqlite-transit-sync/security/advisories) (or a detail-free [Security contact request](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) while PVR is disabled). There is currently no monitored security mailbox.

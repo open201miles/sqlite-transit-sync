@@ -1,7 +1,7 @@
-# MARKETING-LOG: sqlite-transit-sync (ellmos-ai/sqlite-transit-sync)
+# MARKETING-LOG: sqlite-transit-sync (open201miles/sqlite-transit-sync)
 Date: 2026-09-11
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad B)
-Target Repo: ellmos-ai/sqlite-transit-sync
+Target Repo: open201miles/sqlite-transit-sync
 Canonical Path: C:\_Local_DEV\repos\sqlite-transit-sync
 Version: 0.4.0
 Status: ACTIVE / AUDIT STATUS: VERIFIED / PFAD B DISCOVERABILITY VERIFIED
@@ -13,7 +13,7 @@ Status: ACTIVE / AUDIT STATUS: VERIFIED / PFAD B DISCOVERABILITY VERIFIED
 - Ecosystem: open-bricks (umbrella)
 - Domain: Local-first SQLite database synchronization via verified offline snapshots and transactional merge
 - Disambiguation: Distinct from distributed SQL engines (CockroachDB, TiDB, Litestream, LiteFS), cloud-only databases, and unverified file synchronizers. `sqlite-transit-sync` never opens live databases over networks and works exclusively with closed snapshots and manifest digests.
-- Canonical Search Query: ellmos-ai/sqlite-transit-sync
+- Canonical Search Query: open201miles/sqlite-transit-sync
 - Baseline State:
   * 122 passing unit/contract tests (15 subtests) | 100% green
   * Supported versions: 0.4.x
@@ -99,16 +99,16 @@ Status: ACTIVE / AUDIT STATUS: VERIFIED / PFAD B DISCOVERABILITY VERIFIED
 6. ECOSYSTEM & SIBLING TOOLS INTEGRATION MATRIX
 ================================================================================
 - dev-bricks/sync-master: Local-first file transport companion (`sync.files`) powering transit zones.
-- ellmos-ai/policy-registry: Cryptographic policy evaluation and capability-bound agent execution.
-- ellmos-ai/system-gap-master: System drift inspection, sync yard health auditing, and topology validation.
-- ellmos-ai/lock-master: Multi-agent concurrency coordinator with cooperative locking and deadlock detection.
-- ellmos-ai/ticket-master: Local-first ticket and milestone tracking without external server dependencies.
-- ellmos-ai/clutch: Process bridge, stdio isolation, and process supervision for LLM tools.
-- ellmos-ai/memoryhooker: Persistent memory and context hooks for LLM interactions.
-- ellmos-ai/workflowhooker: Event-driven pipeline interception and automated lifecycle hooks.
-- ellmos-ai/ellmos-controlcenter-mcp: Unified orchestration gateway for tools, models, stacks, and subagents.
-- ellmos-ai/ellmos-filecommander-mcp: Safe, hardened file system operations with audit logs and boundary enforcement.
-- ellmos-ai/ellmos-codecommander-mcp: High-level code analysis, AST transformations, and import diagnostic MCP server.
+- open201miles/policy-registry: Cryptographic policy evaluation and capability-bound agent execution.
+- open201miles/system-gap-master: System drift inspection, sync yard health auditing, and topology validation.
+- open201miles/lock-master: Multi-agent concurrency coordinator with cooperative locking and deadlock detection.
+- open201miles/ticket-master: Local-first ticket and milestone tracking without external server dependencies.
+- open201miles/clutch: Process bridge, stdio isolation, and process supervision for LLM tools.
+- open201miles/memoryhooker: Persistent memory and context hooks for LLM interactions.
+- open201miles/workflowhooker: Event-driven pipeline interception and automated lifecycle hooks.
+- open201miles/controlcenter-mcp: Unified orchestration gateway for tools, models, stacks, and subagents.
+- open201miles/filecommander-mcp: Safe, hardened file system operations with audit logs and boundary enforcement.
+- open201miles/codecommander-mcp: High-level code analysis, AST transformations, and import diagnostic MCP server.
 - dev-bricks/automation-master: Local event-sourced automation pipeline with projection-based execution.
 - dev-bricks/DevCenter: Desktop GUI for managing projects, environments, and multi-repo workflows.
 - dev-bricks/CodeBox: Local-first code library and AST pattern index.
@@ -197,7 +197,7 @@ Status: ACTIVE / AUDIT STATUS: VERIFIED / PFAD B DISCOVERABILITY VERIFIED
 ================================================================================
 - Bilingual CONTRIBUTING.md Guidelines:
   * Established comprehensive contributing guidelines in English and German (CONTRIBUTING.md).
-  * Codified 10 Governance and Architectural Invariants (INV-LOCAL-01 to INV-SLA-10), Unprivileged Execution (RunAsInvoker), Plan D Local Development Workflow (C:\_Local_DEV\repos\sqlite-transit-sync as Source of Truth), statutory disclaimer (§ 521 BGB Gefälligkeitsrecht), and binding 48h Security Response SLA (security@ellmos.ai, security@open-bricks.org, support@lukasgeiger.com).
+  * Codified 10 Governance and Architectural Invariants (INV-LOCAL-01 to INV-SLA-10), Unprivileged Execution (RunAsInvoker), Plan D Local Development Workflow (C:\_Local_DEV\repos\sqlite-transit-sync as Source of Truth), statutory disclaimer (§ 521 BGB Gefälligkeitsrecht), and 48h Security Response policy.
 - CI/CD Lifecycle Workflows & Canonical Labels:
   * Provisioned .github/workflows/auto-assign.yml (actions/github-script@v7, timeout-minutes: 5, cancel-in-progress: true, pull-requests: write, issues: write) for automatic owner assignment.
   * Provisioned .github/workflows/label-sync.yml (EndBug/label-sync@v2, timeout-minutes: 5, cancel-in-progress: true, issues: write) and canonical .github/labels.yml with 11 standard labels per GOVERNANCE.md §4.2.

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Sqlite Transit Sync ব্যানার">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -334,7 +334,7 @@ sequenceDiagram
 <a id="what-it-provides"></a><a id="core-capabilities"></a><a id="part-of-the-ellmos-stack-family"></a>
 ## 7. মূল সক্ষমতা ও পৃথক বৈশিষ্ট্যসমূহ
 
-`sqlite-transit-sync` একই মডিউল পরিবারের [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master)-এর একটি সহযোগী: sync-master ফাইল পরিবহন (`sync.files`)-এর মালিক, এই মডিউল ডেটাবেসের অখণ্ডতা ও মার্জিং (`sync.database`)-এর মালিক। উভয়ই স্বতন্ত্রভাবে কাজ করে বা [ellmos-ai](https://github.com/ellmos-ai) পরিবার থেকে স্ট্যাকে গঠিত হয় — [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks) ক্যাটালগ দেখুন। সেই টুলকিটে এর ভূমিকা: ফাইল-সিঙ্কে কোনো লাইভ SQLite নেই — কেবল সেই স্ন্যাপশটগুলি যা ম্যানিফেস্ট এবং SQLite অখণ্ডতা পরীক্ষা পাস করে, সাথে অ্যাপ্লিকেশন-নির্বাচনযোগ্য মার্জ নীতি।
+`sqlite-transit-sync` একই মডিউল পরিবারের [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master)-এর একটি সহযোগী: sync-master ফাইল পরিবহন (`sync.files`)-এর মালিক, এই মডিউল ডেটাবেসের অখণ্ডতা ও মার্জিং (`sync.database`)-এর মালিক। উভয়ই স্বতন্ত্রভাবে কাজ করে বা [ellmos-ai](https://github.com/ellmos-ai) পরিবার থেকে স্ট্যাকে গঠিত হয় — [open201miles/stacks](https://github.com/open201miles/stacks) ক্যাটালগ দেখুন। সেই টুলকিটে এর ভূমিকা: ফাইল-সিঙ্কে কোনো লাইভ SQLite নেই — কেবল সেই স্ন্যাপশটগুলি যা ম্যানিফেস্ট এবং SQLite অখণ্ডতা পরীক্ষা পাস করে, সাথে অ্যাপ্লিকেশন-নির্বাচনযোগ্য মার্জ নীতি।
 
 ### প্রধান সক্ষমতাসমূহ
 
@@ -774,22 +774,22 @@ python scripts/compare_bach_golden.py --output golden/bach_compatibility_report.
 | রিপোজিটরি | ফোকাস / ডোমেন | বিবরণ |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | ফাইল সিঙ্ক ইয়ার্ড | ট্রানজিট জোনে শক্তি প্রদানকারী শক্তিশালী লোকাল-ফার্স্ট ফাইল পরিবহন সহযোগী (`sync.files`)। |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | নীতি রেজিস্ট্রি | ক্রিপ্টোগ্রাফিক নীতি মূল্যায়ন এবং ক্ষমতা-আবদ্ধ এজেন্ট সম্পাদন। |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | সিস্টেম টপোলজি | সিস্টেম বিচ্যুতি পরিদর্শন, সিঙ্ক ইয়ার্ড স্বাস্থ্য নিরীক্ষা এবং টপোলজি যাচাইকরণ। |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | লক ব্যবস্থাপনা | সহযোগিতামূলক লকিং এবং ডেডলক সনাক্তকরণ সহ মাল্টি-এজেন্ট সমসাময়িক সমন্বয়কারী। |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | টাস্ক ট্র্যাকিং | বহিরাগত সার্ভার নির্ভরতা ছাড়া স্থানীয়-প্রথম টিকিট এবং মাইলফলক ট্র্যাকিং। |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | প্রসেস ব্রিজ | সাবপ্রসেস ব্যবস্থাপনা, stdio বিচ্ছিন্নতা, এবং LLM সরঞ্জামগুলির জন্য প্রক্রিয়া তদারকি। |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | দীর্ঘমেয়াদী মেমরি | LLM ইন্টারঅ্যাকশনের জন্য অবিচ্ছিন্ন মেমরি এবং প্রসঙ্গ হুক। |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | ওয়ার্কফ্লো অটোমেশন | ইভেন্ট-চালিত পাইপলাইন ইন্টারসেপশন এবং স্বয়ংক্রিয় জীবনচক্র হুক। |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | কন্ট্রোল সেন্টার MCP | সরঞ্জাম, মডেল, স্ট্যাক এবং সাব-এজেন্টদের জন্য একীভূত অর্কেস্ট্রেশন গেটওয়ে। |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | ফাইল কমান্ডার MCP | অডিট লগ এবং সীমানা প্রয়োগ সহ নিরাপদ, শক্তিশালী ফাইল সিস্টেম অপারেশন। |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | কোড কমান্ডার MCP | উচ্চ-স্তরের কোড বিশ্লেষণ, AST রূপান্তর এবং আমদানি ডায়াগনস্টিক MCP সার্ভার। |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | নীতি রেজিস্ট্রি | ক্রিপ্টোগ্রাফিক নীতি মূল্যায়ন এবং ক্ষমতা-আবদ্ধ এজেন্ট সম্পাদন। |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | সিস্টেম টপোলজি | সিস্টেম বিচ্যুতি পরিদর্শন, সিঙ্ক ইয়ার্ড স্বাস্থ্য নিরীক্ষা এবং টপোলজি যাচাইকরণ। |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | লক ব্যবস্থাপনা | সহযোগিতামূলক লকিং এবং ডেডলক সনাক্তকরণ সহ মাল্টি-এজেন্ট সমসাময়িক সমন্বয়কারী। |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | টাস্ক ট্র্যাকিং | বহিরাগত সার্ভার নির্ভরতা ছাড়া স্থানীয়-প্রথম টিকিট এবং মাইলফলক ট্র্যাকিং। |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | প্রসেস ব্রিজ | সাবপ্রসেস ব্যবস্থাপনা, stdio বিচ্ছিন্নতা, এবং LLM সরঞ্জামগুলির জন্য প্রক্রিয়া তদারকি। |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | দীর্ঘমেয়াদী মেমরি | LLM ইন্টারঅ্যাকশনের জন্য অবিচ্ছিন্ন মেমরি এবং প্রসঙ্গ হুক। |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | ওয়ার্কফ্লো অটোমেশন | ইভেন্ট-চালিত পাইপলাইন ইন্টারসেপশন এবং স্বয়ংক্রিয় জীবনচক্র হুক। |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | কন্ট্রোল সেন্টার MCP | সরঞ্জাম, মডেল, স্ট্যাক এবং সাব-এজেন্টদের জন্য একীভূত অর্কেস্ট্রেশন গেটওয়ে। |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | ফাইল কমান্ডার MCP | অডিট লগ এবং সীমানা প্রয়োগ সহ নিরাপদ, শক্তিশালী ফাইল সিস্টেম অপারেশন। |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | কোড কমান্ডার MCP | উচ্চ-স্তরের কোড বিশ্লেষণ, AST রূপান্তর এবং আমদানি ডায়াগনস্টিক MCP সার্ভার। |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | অটোমেশন ইঞ্জিন | প্রজেকশন-ভিত্তিক এক্সিকিউশন সহ স্থানীয় ইভেন্ট-সোর্সড অটোমেশন পাইপলাইন। |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | ডেভেলপার ককপিট | প্রকল্প, পরিবেশ এবং মাল্টি-রেপো ওয়ার্কফ্লো পরিচালনার জন্য ডেস্কটপ GUI। |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | কোড ম্যানেজমেন্ট | লোকাল-ফার্স্ট কোড লাইব্রেরি এবং AST প্যাটার্ন সূচক। |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | ডকুমেন্ট OCR | OCR স্তর সহ অনুসন্ধানযোগ্য PDF রূপান্তর; এই নির্দেশিকা এর নেটওয়ার্ক বা গোপনীয়তা আচরণ মূল্যায়ন করে না। |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | আমব্রেলা হাব | সমস্ত ওপেন-সোর্স ব্রিকের জন্য মেটা-রিপোজিটরি এবং ছাতা ডকুমেন্টেশন। |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | এজেন্ট কাজ ও প্রক্রিয়া জীবনচক্র | স্থানীয় কাজের ফাইল পরিচালনা করে এবং এজেন্ট প্রক্রিয়া স্থিতি শুরু বা পরীক্ষা করে; SQLite স্ন্যাপশট যাচাইকরণ এবং সারি-স্তরের মার্জ থেকে পৃথক উদ্বেগ। |
+| [open201miles/coma](https://github.com/open201miles/coma) | এজেন্ট কাজ ও প্রক্রিয়া জীবনচক্র | স্থানীয় কাজের ফাইল পরিচালনা করে এবং এজেন্ট প্রক্রিয়া স্থিতি শুরু বা পরীক্ষা করে; SQLite স্ন্যাপশট যাচাইকরণ এবং সারি-স্তরের মার্জ থেকে পৃথক উদ্বেগ। |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

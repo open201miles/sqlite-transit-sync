@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **sqlite-transit-sync** (`ellmos-ai/sqlite-transit-sync`), a local-first SQLite synchronization engine through snapshots checked against SHA-256 manifests and SQLite `PRAGMA quick_check`, with configurable row-level merge policies, built with the Python 3.10+ standard library.
+Thank you for your interest in contributing to **sqlite-transit-sync** (`open201miles/sqlite-transit-sync`), a local-first SQLite synchronization engine through snapshots checked against SHA-256 manifests and SQLite `PRAGMA quick_check`, with configurable row-level merge policies, built with the Python 3.10+ standard library.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -22,7 +22,7 @@ All contributions must strictly adhere to our core architectural invariants:
 7. **Optional HMAC Sender Authentication (`INV-HMAC-07`)**: An API-injected shared-key HMAC-SHA256 authenticator can verify the canonical manifest and sender when configured. Without it, SHA-256 verifies only that the snapshot bytes match the manifest; it does not authenticate the sender. HMAC is not a freshness protocol or a public-key signature.
 8. **Deterministic Row-Level Merge (`INV-MERGE-08`)**: Transactional row-level merge (Last-Write-Wins per primary key, shared column union for schema drift, explicit tombstone policy).
 9. **Conservative Retention Scoping (`INV-RET-09`)**: Snapshot cleanup is dry-run by default, scoped strictly to authorized local-node artifacts.
-10. **Process Permissions & Security Policy (`INV-SLA-10`)**: The process inherits the operating-system permissions of its launcher; this project does not enforce standard-user mode or request elevation. Valid reports go through GitHub Private Vulnerability Reporting (https://github.com/ellmos-ai/sqlite-transit-sync/security/advisories/new); there is no monitored security mailbox. `SECURITY.md` acknowledges valid reports within 48 hours and provides triage assessments within 5 business days, with progress updates until a patch is released.
+10. **Process Permissions & Security Policy (`INV-SLA-10`)**: The process inherits the operating-system permissions of its launcher; this project does not enforce standard-user mode or request elevation. Valid reports go through GitHub Private Vulnerability Reporting (`https://github.com/open201miles/sqlite-transit-sync/security/advisories`) or, while PVR is disabled, a detail-free `Security contact request` issue (`https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request`) asking `@lukisch` for a private channel; there is no monitored security mailbox. `SECURITY.md` defines best-effort targets (48 hours acknowledgment, 5 business days triage, no contractual SLA).
 
 ### 2. Plan D Local Development Workflow
 
@@ -69,7 +69,7 @@ This software is provided free of charge under the permissive MIT License. In ac
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **sqlite-transit-sync** (`ellmos-ai/sqlite-transit-sync`), einer Local-First-Synchronisations-Engine für SQLite-Datenbanken mit SHA-256-Manifest- und SQLite-`PRAGMA quick_check`-Prüfungen sowie konfigurierbaren zeilenbasierten Merge-Policies, implementiert mit der Python-3.10+-Standardbibliothek.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **sqlite-transit-sync** (`open201miles/sqlite-transit-sync`), einer Local-First-Synchronisations-Engine für SQLite-Datenbanken mit SHA-256-Manifest- und SQLite-`PRAGMA quick_check`-Prüfungen sowie konfigurierbaren zeilenbasierten Merge-Policies, implementiert mit der Python-3.10+-Standardbibliothek.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -84,7 +84,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Optionale HMAC-Absenderauthentifizierung (`INV-HMAC-07`)**: Ein per API injizierter Shared-Key-HMAC-SHA256-Authenticator kann das kanonische Manifest und den Absender bei entsprechender Konfiguration prüfen. Ohne ihn stellt SHA-256 nur fest, dass die Snapshot-Bytes mit dem Manifest übereinstimmen; der Absender wird dadurch nicht authentifiziert. HMAC ist kein Frischeprotokoll und keine Public-Key-Signatur.
 8. **Deterministischer zeilenbasierter Merge (`INV-MERGE-08`)**: Transaktionaler zeilenbasierter Merge (Last-Write-Wins je Primärschlüssel, Schnittmengen-Spaltenabgleich bei Schema-Drift, explizite Tombstone-Policy).
 9. **Konservative Aufbewahrungs-Scoping (`INV-RET-09`)**: Bereinigung erfolgt standardmäßig als Dry-Run und ist strikt auf autorisierte lokale Knotenartefakte begrenzt.
-10. **Prozessrechte & Sicherheitsrichtlinie (`INV-SLA-10`)**: Der Prozess übernimmt die Betriebssystemrechte seines Aufrufers; das Projekt erzwingt keinen Standardbenutzermodus und fordert keine Rechteerhöhung an. Gültige Meldungen laufen über GitHub Private Vulnerability Reporting (https://github.com/ellmos-ai/sqlite-transit-sync/security/advisories/new); ein überwachtes Sicherheitspostfach gibt es nicht. `SECURITY.md` sagt zu, gültige Meldungen innerhalb von 48 Stunden zu bestätigen und innerhalb von 5 Werktagen eine Triage-Einschätzung zu geben, mit regelmäßigen Statusmeldungen bis zur Veröffentlichung eines Patches.
+10. **Prozessrechte & Sicherheitsrichtlinie (`INV-SLA-10`)**: Der Prozess übernimmt die Betriebssystemrechte seines Aufrufers; das Projekt erzwingt keinen Standardbenutzermodus und fordert keine Rechteerhöhung an. Gültige Meldungen laufen über GitHub Private Vulnerability Reporting (`https://github.com/open201miles/sqlite-transit-sync/security/advisories`) oder, solange PVR deaktiviert ist, über eine detailfreie `Security contact request`-Anfrage (`https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request`) an `@lukisch`; ein überwachtes Sicherheitspostfach gibt es nicht. `SECURITY.md` definiert Best-Effort-Reaktionsziele (48 Stunden Eingangsbestätigung, 5 Werktage Triage, keine vertragliche Zusage).
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Sqlite Transit Sync banner">
 
-[![CI](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests-und-qualitaetssicherung)
 [![Geprüft: 2026-10-31](https://img.shields.io/badge/gepr%C3%BCft-2026--10--31-blue.svg)](#tests-und-qualitaetssicherung)
@@ -17,7 +17,7 @@
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -353,7 +353,7 @@ derselben Modulfamilie: sync-master verantwortet den Dateitransport
 (`sync.files`), dieses Modul verantwortet Datenbankintegrität und Merge
 (`sync.database`). Beide funktionieren eigenständig oder zusammengestellt in
 Stacks der [ellmos-ai](https://github.com/ellmos-ai)-Familie – siehe den
-Katalog [ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). Die Rolle in
+Katalog [open201miles/stacks](https://github.com/open201miles/stacks). Die Rolle in
 diesem Baukasten: kein offenes SQLite über Datei-Sync, sondern nur geprüfte
 Snapshots mit anwendungsspezifischen Merge-Policies.
 
@@ -565,6 +565,20 @@ config_sha256 = hashlib.sha256(payload).hexdigest()
 | `key_file` | `null`, sonst `$SQLITE_TRANSIT_SYNC_KEY_FILE` | Fernet-Schlüssel für Republica; gehört nicht in den Transit |
 | `republica_root` | `~/.republica` | Zielordner importierter Schaufenster; gehört nicht in den Transit |
 | `allow_key_in_synced_folder` | `false` | Hebt die Prüfung auf, die Schlüssel in Sync-Ordnern abweist |
+
+### Abdeckungsgrenze des Credential-Scans
+
+Der aktive Scanner bindet `main.table_list`, `table_xinfo`, `index_xinfo` und
+`sqlite_schema` (einschließlich Schema-DDL, Triggern, View-Definitionen, aller
+gewöhnlichen Tabellenspalten, generated-Werten sowie impliziter Rowids).
+Expression-Indizes und opake BLOB-Kodierungen verweigern fail-closed. Das
+untypisierte `TransitSync.push()` lehnt sämtliche virtuellen und Shadow-Tabellen
+ab (`[virtual-or-shadow]`). Für untypisiertes `RepublicaTransit` (`fts_contract=None`)
+ist verifiziertes External-Content-FTS5 (`content=<gewöhnliche Tabelle>`) nach
+Prototyp-Layoutprüfung, Nicht-Redaktion der Basistabelle, FTS-Konfigurationsscan
+und FTS5-`'integrity-check'` gegen veraltete oder verwaiste Indextokens
+zulässig; internes, inhaltsloses und FTS3/4-FTS bleiben ohne expliziten
+`fts_contract` weiterhin verweigert.
 
 ### Der Credential-Scan und wie man ihn abschaltet
 
@@ -895,22 +909,22 @@ Siehe [ARCHITECTURE.md](ARCHITECTURE.md), [README.md](README.md) und [SECURITY.m
 | Repository | Fokus / Domäne | Beschreibung |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | Datei-Sync-Yard | Robuster Begleiter für lokalen Dateitransport (`sync.files`) und Bereitstellung von Transit-Zonen. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Policy Registry | Kryptografische Richtlinienprüfung und berechtigungsbasierte Agenten-Ausführung. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | Systemtopologie | Drift-Inspektion, Sync-Yard-Integritätsaudit und Validierung der Systemtopologie. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Lock-Management | Multi-Agenten-Gleichzeitigkeitskoordination mit kooperativer Sperrung und Deadlock-Erkennung. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Aufgabenverwaltung | Lokales Ticket- und Meilenstein-Tracking ohne externe Server-Abhängigkeiten. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Prozessbrücke | Subprozess-Verwaltung, Stdio-Isolation und Prozessüberwachung für LLM-Tools. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Langzeitgedächtnis | Persistente Speicher- und Kontexthooks für wiederkehrende LLM-Interaktionen. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow-Automatisierung | Ereignisgesteuerte Pipeline-Interzeption und automatisierte Lebenszyklus-Hooks. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | Zentrales MCP-Gateway für Werkzeuge, KI-Modelle, Stacks und Subagenten. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | Gehärtete Dateisystem-Operationen mit Audit-Logs und strenger Pfadgrenzen-Durchsetzung. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | MCP-Server für Quellcode-Analyse, AST-Transformationen und Import-Diagnostik. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Policy Registry | Kryptografische Richtlinienprüfung und berechtigungsbasierte Agenten-Ausführung. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | Systemtopologie | Drift-Inspektion, Sync-Yard-Integritätsaudit und Validierung der Systemtopologie. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Lock-Management | Multi-Agenten-Gleichzeitigkeitskoordination mit kooperativer Sperrung und Deadlock-Erkennung. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Aufgabenverwaltung | Lokales Ticket- und Meilenstein-Tracking ohne externe Server-Abhängigkeiten. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Prozessbrücke | Subprozess-Verwaltung, Stdio-Isolation und Prozessüberwachung für LLM-Tools. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Langzeitgedächtnis | Persistente Speicher- und Kontexthooks für wiederkehrende LLM-Interaktionen. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Workflow-Automatisierung | Ereignisgesteuerte Pipeline-Interzeption und automatisierte Lebenszyklus-Hooks. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | Zentrales MCP-Gateway für Werkzeuge, KI-Modelle, Stacks und Subagenten. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | Gehärtete Dateisystem-Operationen mit Audit-Logs und strenger Pfadgrenzen-Durchsetzung. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | MCP-Server für Quellcode-Analyse, AST-Transformationen und Import-Diagnostik. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Automations-Engine | Lokale, ereignisbasierte Automatisierungs-Pipeline mit projektionsbasierter Ausführung. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Entwickler-Cockpit | Desktop-GUI zur Verwaltung lokaler Projekte, Laufzeitumgebungen und Repositories. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Snippet-Verwaltung | Lokale Code-Bibliothek und AST-basierter Quellcode-Index. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | Dokumenten-OCR | Konvertierung in durchsuchbare PDFs mit OCR-Schicht; Netzwerk- und Datenschutzverhalten werden hier nicht bewertet. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Dachorganisation | Dach-Repository und zentrale Dokumentation aller quelloffenen Bricks. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Agenten-Job- und Prozesslebenszyklus | Verwaltet lokale Jobdateien und startet Agentenprozesse bzw. fragt ihren Status ab; ein eigener Aufgabenbereich neben SQLite-Snapshot-Prüfung und zeilenbasiertem Merge. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Agenten-Job- und Prozesslebenszyklus | Verwaltet lokale Jobdateien und startet Agentenprozesse bzw. fragt ihren Status ab; ein eigener Aufgabenbereich neben SQLite-Snapshot-Prüfung und zeilenbasiertem Merge. |
 
 <!-- BEGIN ELLMOS BUNDLE DISCOVERY DE -->
 
@@ -989,3 +1003,14 @@ Das Modul wurde 2026 aus BACH `system/hub/db_sync.py` (ProSync) extrahiert. Die
 eigenständige Fassung ersetzt BACH-spezifische Pfade, Handler, Secrets und
 Tabellenannahmen durch Konfigurations- und Policy-Schnittstellen. Sie führt den
 Merge außerdem je Primärschlüssel aus und ergänzt geprüfte Manifeste.
+
+### Getypte Format-2-FTS5-Verträge (optional)
+
+Anwendungen mit direkter FTS5-Snapshotsynchronisation, beobachtetem Row-Merge
+oder getypten verschlüsselten Replikas können `fts_contract=FtsSnapshotContract(...)`,
+optional `fts_limits=FtsReceiveLimits(...)` sowie `fts_merge_contract=FtsMergeContract(...)`
+(mit `HMACSnapshotAuthenticator`) an `TransitSync` / `RepublicaTransit` übergeben.
+Die private Vorbereitung prüft Pfade, Identitäten und Schlüsselgrenzen durchgängig,
+bereinigt legitim geschlossene Sidecars an verifizierten `closed=True`-Grenzen und
+bewahrt Binärbytes unter Windows (`O_BINARY`). Siehe [ARCHITECTURE.md](ARCHITECTURE.md)
+und [DECISIONS.md](DECISIONS.md).

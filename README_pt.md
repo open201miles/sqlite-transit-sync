@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Banner do SQLite Transit Sync">
 
-[![Integração contínua (CI)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![Integração contínua (CI)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Versão](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Testes](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Verificado em: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![Inventário de licenças: cópia em texto simples](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Atribuição: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Registro de marketing: ativo](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![License](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecossistema: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Organização guarda-chuva: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -341,7 +341,7 @@ mesma família de módulos: o sync-master cuida do transporte de arquivos (`sync
 módulo cuida da integridade e mesclagem do banco de dados (`sync.database`). Ambos funcionam
 sozinhos ou integrados a stacks da família
 [ellmos-ai](https://github.com/ellmos-ai) — consulte o catálogo
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). Sua função
+[open201miles/stacks](https://github.com/open201miles/stacks). Sua função
 nesse conjunto: não transportar bancos SQLite ativos por sincronização de arquivos — apenas snapshots que passam pelas verificações de integridade do manifesto e do SQLite, com
 políticas de mesclagem selecionáveis pela aplicação.
 
@@ -805,22 +805,22 @@ Consulte [ARCHITECTURE.md](ARCHITECTURE.md), [README_de.md](README_de.md) e
 | Repositório | Foco / domínio | Descrição |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | Yard de sincronização de arquivos | Complemento robusto de transporte local-first (`sync.files`) que alimenta as áreas de transporte. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Registro de políticas | Avaliação criptográfica de políticas e execução de agentes limitada por capacidades. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | Topologia do sistema | Inspeção de desvios do sistema, auditoria da saúde do sync yard e validação da topologia. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Gerenciamento de bloqueios | Coordenador de concorrência multiagente com bloqueios cooperativos e detecção de deadlocks. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Acompanhamento de tarefas | Acompanhamento local-first de tickets e marcos sem dependências de servidores externos. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Ponte de processos | Gerenciamento de subprocessos, isolamento de stdio e supervisão de processos para ferramentas LLM. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Memória de longo prazo | Memória persistente e hooks de contexto para interações com LLMs. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Automação de workflows | Interceptação de pipeline orientada a eventos e hooks automatizados de ciclo de vida. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | Gateway unificado de orquestração para ferramentas, modelos, stacks e subagentes. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | Operações de sistema de arquivos seguras e reforçadas, com logs de auditoria e imposição de limites. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | Servidor MCP para análise avançada de código, transformações de AST e diagnóstico de imports. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Registro de políticas | Avaliação criptográfica de políticas e execução de agentes limitada por capacidades. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | Topologia do sistema | Inspeção de desvios do sistema, auditoria da saúde do sync yard e validação da topologia. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Gerenciamento de bloqueios | Coordenador de concorrência multiagente com bloqueios cooperativos e detecção de deadlocks. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Acompanhamento de tarefas | Acompanhamento local-first de tickets e marcos sem dependências de servidores externos. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Ponte de processos | Gerenciamento de subprocessos, isolamento de stdio e supervisão de processos para ferramentas LLM. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Memória de longo prazo | Memória persistente e hooks de contexto para interações com LLMs. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Automação de workflows | Interceptação de pipeline orientada a eventos e hooks automatizados de ciclo de vida. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | Gateway unificado de orquestração para ferramentas, modelos, stacks e subagentes. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | Operações de sistema de arquivos seguras e reforçadas, com logs de auditoria e imposição de limites. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | Servidor MCP para análise avançada de código, transformações de AST e diagnóstico de imports. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Mecanismo de automação | Pipeline local de automação orientado a eventos, com execução baseada em projeções. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Cockpit de desenvolvimento | GUI desktop para gerenciar projetos, ambientes e workflows com vários repositórios. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Gerenciamento de código | Biblioteca de código local-first e índice de padrões de AST. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | OCR de documentos | Conversão de PDFs pesquisáveis com camada OCR; este guia não avalia seu comportamento de rede nem de privacidade. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Hub guarda-chuva | Metarrepositório e documentação geral de todos os bricks de código aberto. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Ciclo de vida de tarefas e processos de agentes | Gerencia arquivos de tarefas locais e inicia ou verifica o status dos processos de agentes; é uma responsabilidade distinta da verificação de snapshots SQLite e da mesclagem em nível de linha. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Ciclo de vida de tarefas e processos de agentes | Gerencia arquivos de tarefas locais e inicia ou verifica o status dos processos de agentes; é uma responsabilidade distinta da verificação de snapshots SQLite e da mesclagem em nível de linha. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

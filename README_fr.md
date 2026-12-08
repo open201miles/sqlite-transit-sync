@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Bannière SQLite Transit Sync">
 
-[![Intégration continue (CI)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/sqlite-transit-sync/actions/workflows/ci.yml)
+[![Intégration continue (CI)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
 [![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
 [![Vérifié : 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
@@ -17,7 +17,7 @@
 [![Inventaire des licences : copie texte brut](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution : NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Journal marketing : actif](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
-[![Licence](https://img.shields.io/github/license/ellmos-ai/sqlite-transit-sync)](LICENSE)
+[![Licence](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Écosystème : ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Organisation fédératrice : open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-informational.svg)](llms.txt)
@@ -350,7 +350,7 @@ famille : sync-master gère le transport des fichiers (`sync.files`), tandis que
 module gère l’intégrité et la fusion des bases de données (`sync.database`). Chacun fonctionne
 seul ou peut être composé dans des stacks de la famille
 [ellmos-ai](https://github.com/ellmos-ai) — voir le catalogue
-[ellmos-ai/stacks](https://github.com/ellmos-ai/stacks). Dans cette boîte à outils, son rôle est le suivant :
+[open201miles/stacks](https://github.com/open201miles/stacks). Dans cette boîte à outils, son rôle est le suivant :
 aucun fichier SQLite actif ne passe par la synchronisation de fichiers ; seuls passent des instantanés dont
 l’intégrité du manifeste et de SQLite est vérifiée, avec des politiques de fusion sélectionnables par l’application.
 
@@ -939,22 +939,22 @@ Voir [ARCHITECTURE.md](ARCHITECTURE.md), [README_de.md](README_de.md) et
 | Dépôt | Domaine | Description |
 |---|---|---|
 | [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master) | Yard de synchronisation de fichiers | Compagnon de transport de fichiers local-first (`sync.files`) pour les zones de transit. |
-| [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) | Registre de politiques | Évaluation cryptographique des politiques et exécution d’agents liée à des capacités. |
-| [ellmos-ai/system-gap-master](https://github.com/ellmos-ai/system-gap-master) | Topologie système | Inspection de la dérive système, vérification de l’état du yard de synchronisation et validation de la topologie. |
-| [ellmos-ai/lock-master](https://github.com/ellmos-ai/lock-master) | Gestion des verrous | Coordinateur de concurrence multi-agents avec verrouillage coopératif et détection des interblocages. |
-| [ellmos-ai/ticket-master](https://github.com/ellmos-ai/ticket-master) | Suivi des tâches | Suivi local-first des tickets et jalons sans dépendances à un serveur externe. |
-| [ellmos-ai/clutch](https://github.com/ellmos-ai/clutch) | Pont de processus | Gestion de sous-processus, isolation de stdio et supervision des processus pour outils LLM. |
-| [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Mémoire à long terme | Mémoire persistante et hooks de contexte pour interactions avec des LLM. |
-| [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Automatisation des flux | Interception de pipelines pilotée par événements et hooks automatisés de cycle de vie. |
-| [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Control Center MCP | Passerelle d’orchestration unifiée pour outils, modèles, stacks et sous-agents. |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Commander MCP | Opérations de système de fichiers sûres et renforcées, avec journaux d’audit et application des limites. |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Commander MCP | Serveur MCP de haut niveau pour l’analyse de code, les transformations AST et le diagnostic des imports. |
+| [open201miles/policy-registry](https://github.com/open201miles/policy-registry) | Registre de politiques | Évaluation cryptographique des politiques et exécution d’agents liée à des capacités. |
+| [open201miles/system-gap-master](https://github.com/open201miles/system-gap-master) | Topologie système | Inspection de la dérive système, vérification de l’état du yard de synchronisation et validation de la topologie. |
+| [open201miles/lock-master](https://github.com/open201miles/lock-master) | Gestion des verrous | Coordinateur de concurrence multi-agents avec verrouillage coopératif et détection des interblocages. |
+| [open201miles/ticket-master](https://github.com/open201miles/ticket-master) | Suivi des tâches | Suivi local-first des tickets et jalons sans dépendances à un serveur externe. |
+| [open201miles/clutch](https://github.com/open201miles/clutch) | Pont de processus | Gestion de sous-processus, isolation de stdio et supervision des processus pour outils LLM. |
+| [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) | Mémoire à long terme | Mémoire persistante et hooks de contexte pour interactions avec des LLM. |
+| [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) | Automatisation des flux | Interception de pipelines pilotée par événements et hooks automatisés de cycle de vie. |
+| [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Control Center MCP | Passerelle d’orchestration unifiée pour outils, modèles, stacks et sous-agents. |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Commander MCP | Opérations de système de fichiers sûres et renforcées, avec journaux d’audit et application des limites. |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Commander MCP | Serveur MCP de haut niveau pour l’analyse de code, les transformations AST et le diagnostic des imports. |
 | [dev-bricks/automation-master](https://github.com/dev-bricks/automation-master) | Moteur d’automatisation | Pipeline d’automatisation local à événements, avec exécution fondée sur des projections. |
 | [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) | Cockpit développeur | Interface graphique de bureau pour gérer des projets, environnements et flux de travail multi-dépôts. |
 | [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) | Gestion du code | Bibliothèque de code local-first et index de motifs AST. |
 | [doc-bricks/PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | OCR de documents | Conversion de PDF consultables avec couche OCR ; ce guide n’évalue pas son comportement réseau ou de confidentialité. |
 | [open-bricks/open-bricks](https://github.com/open-bricks) | Hub fédérateur | Méta-dépôt et documentation fédératrice de toutes les briques open source. |
-| [ellmos-ai/coma](https://github.com/ellmos-ai/coma) | Cycle de vie des tâches et processus d’agents | Gère des fichiers de tâches locaux et démarre ou vérifie l’état des processus d’agents ; sujet distinct de la vérification des instantanés SQLite et de la fusion au niveau des lignes. |
+| [open201miles/coma](https://github.com/open201miles/coma) | Cycle de vie des tâches et processus d’agents | Gère des fichiers de tâches locaux et démarre ou vérifie l’état des processus d’agents ; sujet distinct de la vérification des instantanés SQLite et de la fusion au niveau des lignes. |
 
 <!-- BEGIN GENERATED ELLMOS BUNDLE DISCOVERY -->
 

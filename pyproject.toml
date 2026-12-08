@@ -50,23 +50,23 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/sqlite-transit-sync#readme"
-Repository = "https://github.com/ellmos-ai/sqlite-transit-sync"
-Issues = "https://github.com/ellmos-ai/sqlite-transit-sync/issues"
-Documentation = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/README.md"
-Contributing = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/CONTRIBUTING.md"
-Changelog = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/SECURITY.md"
+Homepage = "https://github.com/open201miles/sqlite-transit-sync#readme"
+Repository = "https://github.com/open201miles/sqlite-transit-sync"
+Issues = "https://github.com/open201miles/sqlite-transit-sync/issues"
+Documentation = "https://github.com/open201miles/sqlite-transit-sync/blob/main/README.md"
+Contributing = "https://github.com/open201miles/sqlite-transit-sync/blob/main/CONTRIBUTING.md"
+Changelog = "https://github.com/open201miles/sqlite-transit-sync/blob/main/CHANGELOG.md"
+Security = "https://github.com/open201miles/sqlite-transit-sync/blob/main/SECURITY.md"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
-"Notice" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/NOTICE"
-"Dependency Inventory" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.md"
-"Dependency Inventory (Text)" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.txt"
-"Plain-Text License" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/LICENSE"
-"Third-Party Licenses" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.md"
-"Third-Party Licenses (Text)" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.txt"
-"Marketing Log" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/MARKETING-LOG.txt"
-"LLM Ready" = "https://github.com/ellmos-ai/sqlite-transit-sync/blob/main/llms.txt"
+"Notice" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/NOTICE"
+"Dependency Inventory" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.md"
+"Dependency Inventory (Text)" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.txt"
+"Plain-Text License" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/LICENSE"
+"Third-Party Licenses" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.md"
+"Third-Party Licenses (Text)" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.txt"
+"Marketing Log" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/MARKETING-LOG.txt"
+"LLM Ready" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/llms.txt"
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "cryptography>=42", "tomli>=2; python_version < '3.11'", "ruff>=0.8"]
