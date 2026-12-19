@@ -113,13 +113,10 @@ redaction list.
 ## Reporting Vulnerabilities
 
 If you discover a security vulnerability, please report it responsibly:
-- **Email (Direct Security Contact)**: [security@ellmos.ai](mailto:security@ellmos.ai)
-- **Secondary Contact**: [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
-- **Umbrella Security**: [security@open-bricks.org](mailto:security@open-bricks.org)
-- **Maintainer**: [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Advisory**: Use the [Private Vulnerability Reporting](https://github.com/open201miles/sqlite-transit-sync/security/advisories/new) tab on GitHub.
+- **GitHub Private Vulnerability Reporting**: If the [Security Advisories](https://github.com/open201miles/sqlite-transit-sync/security/advisories) tab offers private vulnerability reporting, submit your report there.
+- **Fallback when PVR is disabled (`enabled: false`)**: Open a minimal, detail-free [Security contact request](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) asking maintainer `@lukisch` for a private disclosure channel. **Never** include exploit details, live databases, credentials, or personal data in a public issue; there is currently no monitored security mailbox.
 
-We acknowledge receipt of valid reports within **48 hours** and provide triage assessments within **5 business days**, with regular progress updates until a patch is released.
+We aim (best-effort target, no contractual SLA) to acknowledge receipt of valid reports within **48 hours** and provide triage assessments within **5 business days**, with regular progress updates until a patch is released.
 Do not include live databases, actual credentials, or personal records in a report. Provide a minimal synthetic database and redacted manifest instead.
 
 ---
@@ -173,12 +170,9 @@ Die `cleanup`-Routine verifiziert jedes geplante Snapshot- und Manifestpaar einz
 ## Sicherheitskontakt & Schwachstellenmeldung
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich melden:
-- **E-Mail (Sicherheitskontakt)**: [security@ellmos.ai](mailto:security@ellmos.ai)
-- **Sekundärkontakt**: [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
-- **Dachorganisation Security**: [security@open-bricks.org](mailto:security@open-bricks.org)
-- **Maintainer**: [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Advisory**: Über [Private Vulnerability Reporting](https://github.com/open201miles/sqlite-transit-sync/security/advisories/new).
+- **GitHub Private Vulnerability Reporting**: Falls die [Advisories-Seite](https://github.com/open201miles/sqlite-transit-sync/security/advisories) ein privates Meldeformular anbietet, reichen Sie den Bericht dort ein.
+- **Ausweichweg bei deaktiviertem PVR (`enabled: false`)**: Öffnen Sie eine minimale, detailfreie [Kontaktanfrage](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) mit der Bitte an Maintainer `@lukisch` um einen privaten Meldeweg. **Teilen Sie niemals** Exploit-Details, Live-Datenbanken, Zugangsdaten oder persönliche Daten in einem öffentlichen Issue; ein überwachtes Sicherheitspostfach existiert derzeit nicht.
 
-Wir bestätigen den Eingang valider Sicherheitsberichte innerhalb von **48 Stunden** und stellen eine verbindliche Triage-Einschätzung innerhalb von **5 Werktagen** bereit, begleitet von regelmäßigen Fortschrittsberichten bis zur Veröffentlichung eines Patches.
+Wir streben an (Best-Effort-Ziel, keine vertragliche Zusage), den Eingang valider Sicherheitsberichte innerhalb von **48 Stunden** zu bestätigen und eine Triage-Einschätzung nach bestem Bemühen innerhalb von **5 Werktagen** bereitzustellen, begleitet von regelmäßigen Fortschrittsberichten bis zur Veröffentlichung eines Patches.
 Fügen Sie Meldungen niemals Live-Datenbanken, echte Zugangsdaten oder persönliche Daten bei. Nutzen Sie stattdessen eine minimale synthetische Testdatenbank und ein anonymisiertes Manifest.
 

@@ -58,9 +58,11 @@ INV-SLA-10    | Prozessrechte & Sicherheitsrichtlinie  | Rechte des aufrufenden 
    Rechtsmängel bei unentgeltlicher Bereitstellung auf Vorsatz und grobe
    Fahrlässigkeit beschränkt.
 
-5. Verbindliche 48h Sicherheits-SLA:
-   Verbindliche Erstreaktionszeit von 48 Stunden bei Sicherheitsmeldungen über
-   security@ellmos.ai, security@open-bricks.org und support@lukasgeiger.com.
+5. 48h Sicherheits-Reaktionsziel (nach bestem Bemühen):
+   Angestrebte Erstreaktionszeit von 48 Stunden (Best-Effort-Ziel, keine
+   vertragliche Zusage) bei Sicherheitsmeldungen über GitHub Private
+   Vulnerability Reporting bzw. detailfreie Security-Contact-Request-Anfrage
+   (siehe SECURITY.md).
 
 ===============================================================================
 4. LAUFZEIT-KOMPONENTEN
