@@ -4,14 +4,11 @@
 
 [![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Data path](https://img.shields.io/badge/data%20path-local%20SQLite%20%7C%20configured%20transit-informational.svg)](#)
 [![Execution context: Caller permissions](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Contributing: Guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -271,18 +268,6 @@ sequenceDiagram
 - **`[PERSONA-04]` Специалисты по корпоративной безопасности, конфиденциальности и соответствию требованиям:**
   - *Проблема:* строгие требования zero-trust запрещают случайную синхронизацию учетных данных, непроверенных двоичных файлов и привилегированные фоновые службы.
   - *Решение:* включенное по умолчанию сканирование проверяет заданные шаблоны учетных данных перед публикацией; SHA-256 сверяет целостность снимка с манифестом. Через API можно включить HMAC-аутентификатор отправителя. Процесс работает с разрешениями, унаследованными от запускающей его программы.
-
-### Поисковые запросы с выраженным намерением (английский и немецкий)
-
-| Категория намерения | Поисковые запросы на английском (EN) | Поисковые запросы на немецком (DE) |
-|:---|:---|:---|
-| **Синхронизация local-first** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **Целостность и настраиваемое сканирование учетных данных** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **Слияние строк и конфликты** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **Разделенная архитектура** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-Подробное описание персон, поисковых запросов и позиционирования см. в
-[MARKETING-LOG.txt](MARKETING-LOG.txt).
 
 ---
 

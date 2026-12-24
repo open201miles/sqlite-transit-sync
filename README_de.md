@@ -4,14 +4,11 @@
 
 [![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests-und-qualitaetssicherung)
-[![Geprüft: 2026-10-31](https://img.shields.io/badge/gepr%C3%BCft-2026--10--31-blue.svg)](#tests-und-qualitaetssicherung)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Datenpfad](https://img.shields.io/badge/Datenpfad-lokales%20SQLite%20%7C%20konfigurierter%20Transit-informational.svg)](#)
 [![Execution context: Caller permissions](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance--laufzeit-invarianten-matrix)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Mitwirken: Leitfaden](https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg)](CONTRIBUTING.md)
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -32,7 +29,7 @@
 1. [Überblick & Kernidentität](#was-ist-sqlite-transit-sync)
 2. [Visuelle Architekturtopologie & Entkoppelte Ebenen](#systemarchitektur-topologie)
 3. [End-to-End Snapshot- und Synchronisations-Lebenszyklus](#end-to-end-snapshot--und-synchronisations-lebenszyklus)
-4. [Zielgruppen & High-Intent Suchanfragen](#marketing--zielgruppen)
+4. [Zielgruppen](#marketing--zielgruppen)
 5. [Implementiertes Verhalten und Grenzen](#vergleich-mit-distributed-sql)
 6. [Governance- & Laufzeit-Invarianten-Matrix](#governance--laufzeit-invarianten-matrix)
 7. [Eigenschaften & Kernfähigkeiten](#eigenschaften)
@@ -242,7 +239,8 @@ sequenceDiagram
 ---
 
 <a id="marketing--zielgruppen"></a><a id="zielgruppen--high-intent-suchanfragen"></a><a id="zielgruppen"></a>
-## 4. Zielgruppen & High-Intent Suchanfragen
+<a id="4-zielgruppen--high-intent-suchanfragen"></a>
+## 4. Zielgruppen
 
 `sqlite-transit-sync` wurde für modulare, dezentrale Ökosysteme entwickelt und adressiert 4 Kern-Zielgruppen:
 
@@ -258,17 +256,6 @@ sequenceDiagram
 - **`[PERSONA-04]` Enterprise-Sicherheits-, Datenschutz- & Compliance-Verantwortliche:**
   - *Herausforderung:* Strikte Zero-Trust-Richtlinien verbieten versehentliche Secret-Synchronisierung, unkontrollierte Binärdateien und privilegierte Hintergrunddienste.
   - *Lösung:* Der standardmäßig aktive Scan prüft vor der Veröffentlichung konfigurierte Credential-Muster; SHA-256 vergleicht die Snapshot-Integrität mit dem Manifest. Eine Anwendung kann einen per API injizierten HMAC-Authenticator für die Absenderauthentifizierung aktivieren. Der Prozess übernimmt die Rechte seines Aufrufers.
-
-### High-Intent Suchanfragen (Bilingual EN & DE)
-
-| Kategorie | Englische (EN) Suchbegriffe | Deutsche (DE) Suchanfragen |
-|:---|:---|:---|
-| **Local-First Synchronisation** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **Integrität & konfigurierter Credential-Musterscan** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **Zeilen-Merge & Konflikte** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **Entkoppelte Topologie** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-Ausführliche Zielgruppenanalysen, Suchbegriffe und Wettbewerbsvergleiche sind in [MARKETING-LOG.txt](MARKETING-LOG.txt) dokumentiert.
 
 ---
 

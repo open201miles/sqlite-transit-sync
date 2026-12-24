@@ -4,14 +4,11 @@
 
 [![Intégration continue (CI)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![Vérifié : 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Version de Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Plateformes](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Chemin des données](https://img.shields.io/badge/data%20path-local%20SQLite%20%7C%20configured%20transit-informational.svg)](#)
 [![Contexte d’exécution : autorisations de l’appelant](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![Sécurité](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Politique de signalement de sécurité](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Contribution : guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Inventaire des licences tierces](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![Inventaire des licences : copie texte brut](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -255,17 +252,6 @@ sequenceDiagram
 - **`[PERSONA-04]` Responsables de la sécurité, de la confidentialité et de la conformité en entreprise :**
   - *Défi :* des exigences strictes de confiance zéro interdisent la synchronisation accidentelle d’identifiants, de blobs binaires non vérifiés et de services en arrière-plan privilégiés.
   - *Solution :* l’analyse activée par défaut vérifie les motifs d’identifiants configurés avant la publication ; SHA-256 vérifie l’intégrité de l’instantané par rapport au manifeste. Un authentificateur HMAC injecté via l’API peut être activé pour authentifier l’émetteur. Le processus hérite des autorisations de son lanceur.
-
-### Requêtes de recherche à forte intention (bilingues EN et DE)
-
-| Catégorie d’intention | Requêtes de recherche en anglais (EN) | Requêtes de recherche en allemand (DE) |
-|:---|:---|:---|
-| **Synchronisation local-first** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **Intégrité et analyse configurée des motifs d’identifiants** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **Fusion au niveau des lignes et conflits** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **Architecture découplée** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-Pour consulter le détail des profils, les requêtes de recherche à forte intention et le positionnement, voir [MARKETING-LOG.txt](MARKETING-LOG.txt).
 
 ---
 

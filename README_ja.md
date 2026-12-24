@@ -4,14 +4,11 @@
 
 [![継続的インテグレーション (CI)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![バージョン](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![テスト](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![確認日: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Python バージョン](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![対応プラットフォーム](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![データパス](https://img.shields.io/badge/data%20path-local%20SQLite%20%7C%20configured%20transit-informational.svg)](#)
 [![実行コンテキスト: 呼び出し元の権限](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![セキュリティ](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![セキュリティ対応方針](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![貢献ガイド](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![サードパーティライセンス一覧](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![ライセンス一覧: テキスト版](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -246,17 +243,6 @@ sequenceDiagram
 - **`[PERSONA-04]` エンタープライズのセキュリティ・プライバシー・コンプライアンス担当者:**
   - *課題:* 厳格なゼロトラスト要件では、認証情報の意図しない同期、未検証のバイナリデータ、特権を持つバックグラウンドサービスが許されません。
   - *解決策:* 既定で有効な検査は公開前に設定済みの認証情報パターンを調べ、SHA-256はスナップショットの整合性をマニフェストと照合します。送信元認証には、APIから渡すHMAC認証器を有効にできます。プロセスは起動元の権限を引き継ぎます。
-
-### 検索意図の強い検索語（英語・ドイツ語）
-
-| 検索意図の分類 | 英語（EN）の検索語 | ドイツ語（DE）の検索語 |
-|:---|:---|:---|
-| **ローカル優先の同期** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **整合性と設定可能な認証情報パターン検査** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **行単位のマージと競合** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **分離されたアーキテクチャ** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-利用者像の詳細、検索意図の強い検索語、競合製品との位置付けについては [MARKETING-LOG.txt](MARKETING-LOG.txt) を参照してください。
 
 ---
 

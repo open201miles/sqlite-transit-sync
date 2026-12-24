@@ -4,14 +4,11 @@
 
 [![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Data path](https://img.shields.io/badge/data%20path-local%20SQLite%20%7C%20configured%20transit-informational.svg)](#)
 [![Execution context: Caller permissions](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Contributing: Guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -32,7 +29,7 @@
 1. [Executive Summary & Core Identity](#what-is-sqlite-transit-sync)
 2. [Visual Architecture Topology & Decoupled Layers](#system-architecture-topology)
 3. [End-to-End Snapshot & Synchronization Lifecycle](#end-to-end-snapshot-synchronization-lifecycle)
-4. [Target Personas & High-Intent SEO Queries](#marketing--target-personas)
+4. [Target Personas](#marketing--target-personas)
 5. [Implemented Behavior & Limits](#comparison-with-distributed-sql)
 6. [Governance & Runtime Invariants Matrix](#governance-runtime-invariants-matrix)
 7. [Core Capabilities & Decoupled Features](#what-it-provides)
@@ -239,7 +236,8 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. Target Personas & High-Intent SEO Queries
+<a id="4-target-personas--high-intent-seo-queries"></a>
+## 4. Target Personas
 
 Designed for modular, decentralized ecosystems, `sqlite-transit-sync` addresses 4 core stakeholder personas:
 
@@ -255,17 +253,6 @@ Designed for modular, decentralized ecosystems, `sqlite-transit-sync` addresses 
 - **`[PERSONA-04]` Enterprise Security, Privacy & Compliance Officers:**
   - *Challenge:* Strict zero-trust mandates forbid accidental credential synchronization, unverified binary blobs, and privileged background services.
   - *Solution:* The default-on scan checks configured credential patterns before publication; SHA-256 checks snapshot integrity against the manifest. An API-injected HMAC authenticator can be enabled for sender authentication. The process inherits the permissions of its launcher.
-
-### High-Intent Search Queries (Bilingual EN & DE)
-
-| Intent Category | English (EN) Search Queries | German (DE) Suchbegriffe |
-|:---|:---|:---|
-| **Local-First Synchronization** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **Integrity & Configured Credential-Pattern Scan** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **Row-Level Merge & Conflicts** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **Decoupled Architecture** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-For detailed persona breakdowns, high-intent search queries, and competitive positioning, consult [MARKETING-LOG.txt](MARKETING-LOG.txt).
 
 ---
 
