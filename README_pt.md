@@ -29,7 +29,7 @@
 1. [Resumo executivo e identidade central](#what-is-sqlite-transit-sync)
 2. [Topologia visual da arquitetura e camadas desacopladas](#system-architecture-topology)
 3. [Ciclo de vida completo de snapshots e sincronização](#end-to-end-snapshot-synchronization-lifecycle)
-4. [Personas-alvo e consultas SEO de alta intenção](#marketing--target-personas)
+4. [Personas-alvo](#marketing--target-personas)
 5. [Comportamento implementado e limites](#comparison-with-distributed-sql)
 6. [Matriz de governança e invariantes de execução](#governance-runtime-invariants-matrix)
 7. [Recursos centrais e funcionalidades desacopladas](#what-it-provides)
@@ -227,7 +227,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. Personas-alvo e consultas SEO de alta intenção
+## 4. Personas-alvo
 
 Projetado para ecossistemas modulares e descentralizados, `sqlite-transit-sync` atende a quatro personas centrais:
 

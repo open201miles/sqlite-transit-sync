@@ -29,7 +29,7 @@
 1. [执行摘要与核心定位](#what-is-sqlite-transit-sync)
 2. [可视化架构拓扑与解耦层](#system-architecture-topology)
 3. [端到端快照与同步生命周期](#end-to-end-snapshot-synchronization-lifecycle)
-4. [目标用户画像与高意向 SEO 搜索词](#marketing--target-personas)
+4. [目标用户画像](#marketing--target-personas)
 5. [已实现行为与限制](#comparison-with-distributed-sql)
 6. [治理与运行时不变量矩阵](#governance-runtime-invariants-matrix)
 7. [核心能力与解耦功能](#what-it-provides)
@@ -234,7 +234,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. 目标用户画像与高意向 SEO 搜索词
+## 4. 目标用户画像
 
 面向模块化、去中心化生态，`sqlite-transit-sync` 服务于以下 4 类核心相关人员：
 
@@ -250,17 +250,6 @@ sequenceDiagram
 - **`[PERSONA-04]` 企业安全、隐私与合规负责人：**
   - *挑战：* 严格的零信任要求禁止意外同步凭据、未经验证的二进制文件以及具备特权的后台服务。
   - *方案：* 默认开启的扫描器会在发布前检查配置的凭据模式；SHA-256 会依据清单检查快照完整性。可启用由 API 注入的 HMAC authenticator 来验证发送方身份。进程继承启动它的进程所具备的权限。
-
-### 高意向搜索词（英语 EN 与德语 DE）
-
-| 意图类别 | 英语（EN）搜索词 | 德语（DE）搜索词 |
-|:---|:---|:---|
-| **本地优先同步** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **完整性与配置式凭据模式扫描** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **行级合并与冲突** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **解耦架构** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-关于用户画像、高意向搜索词和竞争定位的详细内容，请参阅 [MARKETING-LOG.txt](MARKETING-LOG.txt)。
 
 ---
 

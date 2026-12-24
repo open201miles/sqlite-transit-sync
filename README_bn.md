@@ -29,7 +29,7 @@
 1. [নির্বাহী সারসংক্ষেপ ও মূল পরিচয়](#what-is-sqlite-transit-sync)
 2. [ভিজ্যুয়াল আর্কিটেকচার টপোলজি ও ডিকপলড স্তরসমূহ](#system-architecture-topology)
 3. [এন্ড-টু-এন্ড স্ন্যাপশট ও সিঙ্ক্রোনাইজেশন জীবনচক্র](#end-to-end-snapshot-synchronization-lifecycle)
-4. [টার্গেট পারসোনা ও উচ্চ-উদ্দেশ্যমূলক এসইও অনুসন্ধান](#marketing--target-personas)
+4. [লক্ষ্য ব্যবহারকারী](#marketing--target-personas)
 5. [বাস্তবায়িত আচরণ ও সীমাবদ্ধতা](#comparison-with-distributed-sql)
 6. [গভর্নেন্স ও রানটাইম ইনভেরিয়েন্টস ম্যাট্রিক্স](#governance-runtime-invariants-matrix)
 7. [মূল সক্ষমতা ও ডিকপলড বৈশিষ্ট্যসমূহ](#what-it-provides)
@@ -226,7 +226,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. লক্ষ্য ব্যবহারকারী ও উচ্চ-উদ্দেশ্যমূলক অনুসন্ধান
+## 4. লক্ষ্য ব্যবহারকারী
 
 মডুলার, বিকেন্দ্রীকৃত ইকোসিস্টেমের জন্য পরিকল্পিত, `sqlite-transit-sync` ৪টি মূল অংশীদার ব্যক্তিত্বের চাহিদা পূরণ করে:
 

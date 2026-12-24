@@ -29,7 +29,7 @@
 1. [कार्यकारी सारांश और मुख्य पहचान](#what-is-sqlite-transit-sync)
 2. [दृश्य आर्किटेक्चर टोपोलॉजी और डिकपल्ड परतें](#system-architecture-topology)
 3. [एंड-टू-एंड स्नैपशॉट और सिंक्रोनाइज़ेशन जीवनचक्र](#end-to-end-snapshot-synchronization-lifecycle)
-4. [लक्षित व्यक्तित्व और उच्च-इरादा SEO प्रश्न](#marketing--target-personas)
+4. [लक्षित उपयोगकर्ता](#marketing--target-personas)
 5. [कार्यान्वित व्यवहार और सीमाएं](#comparison-with-distributed-sql)
 6. [गवर्नेंस और रनटाइम इनवेरिएंट्स मैट्रिक्स](#governance-runtime-invariants-matrix)
 7. [मुख्य क्षमताएं और डिकपल्ड सुविधाएं](#what-it-provides)
@@ -226,7 +226,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. लक्षित उपयोगकर्ता और उच्च-आशय खोज प्रश्न
+## 4. लक्षित उपयोगकर्ता
 
 मॉड्यूलर, विकेंद्रीकृत पारिस्थितिक तंत्र के लिए डिज़ाइन किया गया, `sqlite-transit-sync` 4 मुख्य हितधारक व्यक्तित्वों को संबोधित करता है:
 
@@ -242,17 +242,6 @@ sequenceDiagram
 - **`[PERSONA-04]` एंटरप्राइज़ सुरक्षा, गोपनीयता और अनुपालन अधिकारी:**
   - *चुनौती:* सख्त शून्य-विश्वास नियम आकस्मिक क्रेडेंशियल सिंक्रोनाइज़ेशन, असत्यापित बाइनरी ब्लॉब्स और विशेषाधिकार प्राप्त पृष्ठभूमि सेवाओं को प्रतिबंधित करते हैं।
   - *समाधान:* डिफ़ॉल्ट-चालू स्कैन प्रकाशन से पहले कॉन्फ़िगर किए गए क्रेडेंशियल पैटर्न की जांच करता है; SHA-256 मेनिफेस्ट के विरुद्ध स्नैपशॉट अखंडता की पुष्टि करता है। प्रेषक प्रमाणीकरण के लिए API-इंजेक्‍टेड HMAC प्रमाणक सक्षम किया जा सकता है। प्रक्रिया इसे शुरू करने वाले उपयोगकर्ता की अनुमतियाँ प्राप्त करती है।
-
-### उच्च-आशय खोज प्रश्न (द्विभाषी EN और DE)
-
-| इरादा श्रेणी | अंग्रेजी (EN) खोज प्रश्न | जर्मन (DE) खोज शब्द |
-|:---|:---|:---|
-| **लोकल-फर्स्ट सिंक्रोनाइज़ेशन** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **अखंडता और कॉन्फ़िगर क्रेडेंशियल-पैटर्न स्कैन** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **पंक्ति-स्तरीय मर्ज और संघर्ष** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **डिकपल्ड आर्किटेक्चर** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-विस्तृत व्यक्तित्व विवरण, उच्च-इरादा खोज प्रश्नों और प्रतिस्पर्धी स्थिति के लिए [MARKETING-LOG.txt](MARKETING-LOG.txt) देखें।
 
 ---
 

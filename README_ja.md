@@ -29,7 +29,7 @@
 1. [概要と中核となる役割](#what-is-sqlite-transit-sync)
 2. [アーキテクチャ構成図と分離された層](#system-architecture-topology)
 3. [スナップショット同期のエンドツーエンドの流れ](#end-to-end-snapshot-synchronization-lifecycle)
-4. [想定ユーザーと検索意図の強いSEO検索語](#marketing--target-personas)
+4. [想定ユーザー](#marketing--target-personas)
 5. [実装済みの動作と制約](#comparison-with-distributed-sql)
 6. [ガバナンスと実行時不変条件の一覧](#governance-runtime-invariants-matrix)
 7. [主な機能と独立した機能群](#what-it-provides)
@@ -227,7 +227,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. 想定ユーザーと検索意図の強いSEO検索語
+## 4. 想定ユーザー
 
 モジュール型の分散エコシステム向けに設計された `sqlite-transit-sync` は、次の4つの主な利用者像を対象とします。
 

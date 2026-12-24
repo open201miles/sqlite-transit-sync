@@ -29,7 +29,7 @@
 1. [Краткое описание и основное назначение](#what-is-sqlite-transit-sync)
 2. [Визуальная схема архитектуры и независимые слои](#system-architecture-topology)
 3. [Полный цикл снимка и синхронизации](#end-to-end-snapshot-synchronization-lifecycle)
-4. [Целевые пользователи и SEO-запросы с выраженным намерением](#marketing--target-personas)
+4. [Целевые пользователи](#marketing--target-personas)
 5. [Реализованное поведение и ограничения](#comparison-with-distributed-sql)
 6. [Матрица инвариантов управления и выполнения](#governance-runtime-invariants-matrix)
 7. [Основные возможности и независимые функции](#what-it-provides)
@@ -251,7 +251,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. Целевые пользователи и SEO-запросы с выраженным намерением
+## 4. Целевые пользователи
 
 Модуль `sqlite-transit-sync` рассчитан на модульные децентрализованные
 экосистемы и предназначен для четырех основных групп пользователей:

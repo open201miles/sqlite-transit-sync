@@ -29,7 +29,7 @@
 1. [ملخص تنفيذي والهوية الأساسية](#what-is-sqlite-transit-sync)
 2. [طوبولوجيا البنية المعمارية المرئية والطبقات المنفصلة](#system-architecture-topology)
 3. [دورة حياة اللقطات والمزامنة من البداية إلى النهاية](#end-to-end-snapshot-synchronization-lifecycle)
-4. [الشخصيات المستهدفة واستعلامات تحسين محركات البحث عالية القصد](#marketing--target-personas)
+4. [الفئات المستهدفة](#marketing--target-personas)
 5. [السلوك المنفذ والقيود](#comparison-with-distributed-sql)
 6. [مصفوفة ثوابت الحوكمة ووقت التشغيل](#governance-runtime-invariants-matrix)
 7. [القدرات الأساسية والميزات المنفصلة](#what-it-provides)
@@ -226,7 +226,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. الفئات المستهدفة وعبارات البحث عالية القصد
+## 4. الفئات المستهدفة
 
 تم تصميم `sqlite-transit-sync` للأنظمة البيئية اللامركزية والوحدات النمطية، وهو يخاطب 4 شخصيات رئيسية من أصحاب المصلحة:
 
@@ -242,17 +242,6 @@ sequenceDiagram
 - **`[PERSONA-04]` مسؤولو الأمان والخصوصية والامتثال في المؤسسات:**
   - *التحدي:* تمنع متطلبات انعدام الثقة الصارمة المزامنة العرضية لبيانات الاعتماد والكائنات الثنائية غير المؤكدة والخدمات ذات الصلاحيات المرتفعة التي تعمل في الخلفية.
   - *الحل:* يتحقق الفحص المفعل افتراضياً من أنماط بيانات الاعتماد المكوّنة قبل النشر؛ وتتحقق تجزئة SHA-256 من سلامة اللقطة مقابل ملف البيان. يمكن تمكين مصادق HMAC يتم حقنه عبر واجهة برمجة التطبيقات لمصادقة المرسل. ترث العملية أذونات المستخدم الذي قام بتشغيلها.
-
-### عبارات البحث عالية القصد (ثنائية اللغة EN و DE)
-
-| فئة القصد | استعلامات البحث بالإنجليزية (EN) | مصطلحات البحث بالألمانية (DE) |
-|:---|:---|:---|
-| **المزامنة المحلية أولاً** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **السلامة وفحص أنماط الاعتماد المكوّنة** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **دمج الصفوف والتعارضات** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **البنية المعمارية المنفصلة** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-للحصول على تفاصيل دقيقة للشخصيات المستهدفة واستعلامات البحث عالية القصد والتموضع التنافسي، يُرجى الرجوع إلى [MARKETING-LOG.txt](MARKETING-LOG.txt).
 
 ---
 
