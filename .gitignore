@@ -94,3 +94,7 @@ id_ed25519*
 .DS_Store
 *.swp
 *.swo
+
+# Interne Marketing-Logs (niemals ins Repo committen)
+MARKETING-LOG.txt
+*MARKETING-LOG.txt

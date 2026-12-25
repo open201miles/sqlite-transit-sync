@@ -16,7 +16,6 @@
 [![Inventário de licenças de terceiros](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![Inventário de licenças: cópia em texto simples](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Atribuição: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Registro de marketing: ativo](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecossistema: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Organização guarda-chuva: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -255,8 +254,6 @@ Projetado para ecossistemas modulares e descentralizados, `sqlite-transit-sync` 
 | **Integridade e verificação configurável de padrões de credenciais** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
 | **Mesclagem em nível de linha e conflitos** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
 | **Arquitetura desacoplada** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-Para detalhes sobre as personas, consultas de busca de alta intenção e posicionamento competitivo, consulte [MARKETING-LOG.txt](MARKETING-LOG.txt).
 
 ---
 
@@ -549,7 +546,6 @@ depois renomeados dentro daquele sistema de arquivos de destino. O manifesto vem
 o par de arquivos não forma uma única transação atômica. Erros de limpeza privada são propagados.
 Falhas podem deixar áreas de trabalho privadas; não há apagamento seguro ou limpeza automática
 de artefatos históricos ou externos.
-
 
 **Desativar a verificação é uma escolha legítima**, não uma solução improvisada. Se o transporte for um local de armazenamento que você controla e em que confia — seu próprio servidor, um volume hospedado na UE sob seu contrato ou uma unidade removível criptografada — e você *quiser* que as credenciais sejam transportadas com os dados, configure:
 

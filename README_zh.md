@@ -16,7 +16,6 @@
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -262,8 +261,6 @@ sequenceDiagram
 | **完整性与配置式凭据模式扫描** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
 | **行级合并与冲突** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
 | **解耦架构** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-关于用户画像、高意向搜索词和竞争定位的详细内容，请参阅 [MARKETING-LOG.txt](MARKETING-LOG.txt)。
 
 ---
 
@@ -583,7 +580,6 @@ config_sha256 = hashlib.sha256(payload).hexdigest()
 **准备与发布的边界：** 原始备份、脱敏和扫描均在已配置本地状态父目录下的每次调用临时目录中运行，位于规范传输目录之外。Republica 也在此准备其明文 SQL/gzip，并在将任何内容复制到传输目录之前进行加密。请将该状态父目录保持在本地、私有，并置于共享/同步文件夹之外；使用相同操作系统账户的其他同步根目录和进程不在本保证范围内。可选的模式扫描并不是完全的密钥检测。
 
 只有经过检查的快照字节（普通推送）或密文（Republica）才会复制到独占创建的传输临时文件中，经过大小/哈希验证后，在该目标文件系统中重命名。清单随后写入；该文件对不是单一的原子事务。私有清理错误会向上抛出。异常崩溃可能会残留私有工作区；本模块不提供对历史/外部工件的安全擦除或自动清理保证。
-
 
 **关闭扫描是合理的选择**，并非权宜之计。如果传输位置由你控制且可信——例如
 自己的服务器、合同范围内托管于欧盟的卷，或加密的可移动驱动器——并且你

@@ -16,7 +16,6 @@
 [![サードパーティライセンス一覧](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![ライセンス一覧: テキスト版](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![クレジット: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![マーケティングログ: 有効](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![エコシステム: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![統括組織: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -255,8 +254,6 @@ sequenceDiagram
 | **整合性と設定可能な認証情報パターン検査** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
 | **行単位のマージと競合** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
 | **分離されたアーキテクチャ** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
-
-利用者像の詳細、検索意図の強い検索語、競合製品との位置付けについては [MARKETING-LOG.txt](MARKETING-LOG.txt) を参照してください。
 
 ---
 
@@ -532,7 +529,6 @@ config_sha256 = hashlib.sha256(payload).hexdigest()
 **準備と公開の境界:** 生のバックアップ、秘匿化、および検査は、正規の転送領域の外側にある、設定されたローカル状態の親ディレクトリ配下の呼び出しごとの一時ディレクトリで実行されます。Republica もそこで平文の SQL/gzip を準備し、転送領域にコピーする前に暗号化します。この状態の親ディレクトリは、ローカルかつ非公開に保ち、共有・同期フォルダの外側に配置してください。同一 OS アカウントを使用する他の同期ルートやプロセスはこの保証の対象外です。任意のパターン検査は完全な機密検出ではありません。
 
 検査済みのスナップショットバイト（通常のプッシュ）または暗号文（Republica）のみが、排他的に作成された転送用一時ファイルにコピーされ、サイズとハッシュが検証された後、その対象ファイルシステム内でリネームされます。マニフェストがそれに続きます。このファイルペアは単一のアトミックなトランザクションではありません。プライベートなクリーンアップエラーは伝播します。クラッシュによりプライベートな作業スペースが残る場合があります。過去のアーティファクトや外部のアーティファクトに対する安全な完全消去や自動クリーンアップは提供されません。
-
 
 **無効化は正当な選択肢であり、回避策ではありません**。自分で管理し信頼できる場所（自前サーバー、契約に基づくEU内ホストのボリューム、暗号化したリムーバブルドライブなど）を転送領域として使い、認証情報もデータと一緒に運びたい場合は、次のように設定します。
 
