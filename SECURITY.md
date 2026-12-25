@@ -113,8 +113,8 @@ redaction list.
 ## Reporting Vulnerabilities
 
 If you discover a security vulnerability, please report it responsibly:
-- **GitHub Private Vulnerability Reporting**: If the [Security Advisories](https://github.com/open201miles/sqlite-transit-sync/security/advisories) tab offers private vulnerability reporting, submit your report there.
-- **Fallback when PVR is disabled (`enabled: false`)**: Open a minimal, detail-free [Security contact request](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) asking maintainer `@lukisch` for a private disclosure channel. **Never** include exploit details, live databases, credentials, or personal data in a public issue; there is currently no monitored security mailbox.
+- **GitHub Private Vulnerability Reporting (preferred)**: Submit your report privately via [GitHub Security Advisories](https://github.com/open201miles/sqlite-transit-sync/security/advisories/new).
+- **Fallback (if the advisory form is unavailable)**: Open a minimal, detail-free [Security contact request](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) asking maintainer `@lukisch` for a private disclosure channel. **Never** include exploit details, live databases, credentials, or personal data in a public issue; there is currently no monitored security mailbox.
 
 We aim (best-effort target, no contractual SLA) to acknowledge receipt of valid reports within **48 hours** and provide triage assessments within **5 business days**, with regular progress updates until a patch is released.
 Do not include live databases, actual credentials, or personal records in a report. Provide a minimal synthetic database and redacted manifest instead.
@@ -170,8 +170,8 @@ Die `cleanup`-Routine verifiziert jedes geplante Snapshot- und Manifestpaar einz
 ## Sicherheitskontakt & Schwachstellenmeldung
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich melden:
-- **GitHub Private Vulnerability Reporting**: Falls die [Advisories-Seite](https://github.com/open201miles/sqlite-transit-sync/security/advisories) ein privates Meldeformular anbietet, reichen Sie den Bericht dort ein.
-- **Ausweichweg bei deaktiviertem PVR (`enabled: false`)**: Öffnen Sie eine minimale, detailfreie [Kontaktanfrage](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) mit der Bitte an Maintainer `@lukisch` um einen privaten Meldeweg. **Teilen Sie niemals** Exploit-Details, Live-Datenbanken, Zugangsdaten oder persönliche Daten in einem öffentlichen Issue; ein überwachtes Sicherheitspostfach existiert derzeit nicht.
+- **GitHub Private Vulnerability Reporting (bevorzugt)**: Reichen Sie Ihren Bericht vertraulich über [GitHub Security Advisories](https://github.com/open201miles/sqlite-transit-sync/security/advisories/new) ein.
+- **Ausweichweg (falls das Meldeformular nicht verfügbar ist)**: Öffnen Sie eine minimale, detailfreie [Kontaktanfrage](https://github.com/open201miles/sqlite-transit-sync/issues/new?title=Security%20contact%20request) mit der Bitte an Maintainer `@lukisch` um einen privaten Meldeweg. **Teilen Sie niemals** Exploit-Details, Live-Datenbanken, Zugangsdaten oder persönliche Daten in einem öffentlichen Issue; ein überwachtes Sicherheitspostfach existiert derzeit nicht.
 
 Wir streben an (Best-Effort-Ziel, keine vertragliche Zusage), den Eingang valider Sicherheitsberichte innerhalb von **48 Stunden** zu bestätigen und eine Triage-Einschätzung nach bestem Bemühen innerhalb von **5 Werktagen** bereitzustellen, begleitet von regelmäßigen Fortschrittsberichten bis zur Veröffentlichung eines Patches.
 Fügen Sie Meldungen niemals Live-Datenbanken, echte Zugangsdaten oder persönliche Daten bei. Nutzen Sie stattdessen eine minimale synthetische Testdatenbank und ein anonymisiertes Manifest.

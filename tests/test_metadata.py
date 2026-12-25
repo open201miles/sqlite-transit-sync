@@ -89,6 +89,9 @@ class TestMetadata(unittest.TestCase):
         self.assertIn("0.4.x", content)
         self.assertIn("48 hours", content)
         self.assertIn("48 Stunden", content)
+        self.assertIn("https://github.com/open201miles/sqlite-transit-sync/security/advisories/new", content)
+        self.assertNotIn("pvr is disabled", content.lower())
+        self.assertNotIn("deaktiviertem pvr", content.lower())
         self.assertIn("issues/new?title=Security%20contact%20request", content)
         self.assertIn("best-effort", content.lower())
         self.assert_no_dead_security_contacts()
@@ -304,7 +307,7 @@ class TestMetadata(unittest.TestCase):
             )
 
     def test_runtime_invariants_matrix(self):
-        """Both READMEs and MARKETING-LOG must codify the 10 Governance & Runtime Invariants."""
+        """Both READMEs and llms.txt must codify the 10 Governance & Runtime Invariants."""
         invariant_ids = [
             "INV-LOCAL-01",
             "INV-SNAP-02",
@@ -332,11 +335,8 @@ class TestMetadata(unittest.TestCase):
                     f"Invariant row #{idx} missing from matrix in {fname}",
                 )
 
-        # Check invariants also codified in MARKETING-LOG.txt and llms.txt
-        mkt_text = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
+        # Check invariants summary also codified in llms.txt
         llms_text = (ROOT / "llms.txt").read_text(encoding="utf-8")
-        for inv in invariant_ids:
-            self.assertIn(inv, mkt_text, f"Invariant {inv} missing from MARKETING-LOG.txt")
         self.assertIn("INV-LOCAL-01 to INV-SLA-10", llms_text)
 
     def test_security_sla_and_triage(self):
@@ -347,25 +347,14 @@ class TestMetadata(unittest.TestCase):
         self.assertIn("48 Stunden", security)
         self.assertIn("5 Werktagen", security)
 
-    def test_local_marketing_log_present(self):
-        """Repository root must contain MARKETING-LOG.txt documenting personas, search queries, and competitive matrix."""
-        mkt = ROOT / "MARKETING-LOG.txt"
-        self.assertTrue(mkt.exists(), "MARKETING-LOG.txt must exist in repo root")
-        text = mkt.read_text(encoding="utf-8")
-        self.assertIn("open201miles/sqlite-transit-sync", text)
-        self.assertIn("PFAD B", text.upper())
-        self.assertIn("DISCOVERABILITY", text.upper())
-        # Personas
-        self.assertIn("Autonomous AI Agent Engineers", text)
-        self.assertIn("Multi-Device & Cloud-Sync Developers", text)
-        self.assertIn("Local-First & Zero-Egress Tool Builders", text)
-        self.assertIn("Enterprise Security, Privacy & Compliance Officers", text)
-        # Search queries
-        self.assertIn("sqlite synchronization python zero-dependency", text)
-        self.assertIn("lokale datenbank synchronisation offline snapshots", text)
-        # 4-way competitive matrix
-        self.assertIn("Litestream / LiteFS", text)
-        self.assertIn("Distributed SQL (Cockroach/TiDB)", text)
+    def test_marketing_log_excluded_from_tracking(self):
+        """MARKETING-LOG.txt must remain untracked and excluded in .gitignore."""
+        tracked = subprocess.check_output(
+            ["git", "ls-files"], cwd=ROOT, text=True, encoding="utf-8"
+        ).splitlines()
+        self.assertNotIn("MARKETING-LOG.txt", tracked, "MARKETING-LOG.txt must not be tracked in git")
+        gi_text = (ROOT / ".gitignore").read_text(encoding="utf-8")
+        self.assertIn("MARKETING-LOG.txt", gi_text, ".gitignore must exclude MARKETING-LOG.txt")
 
     def test_ecosystem_sibling_tools(self):
         """Both READMEs must include cross-links to at least 15 sibling ecosystem tools."""
@@ -405,14 +394,13 @@ class TestMetadata(unittest.TestCase):
         self.assertEqual([], runtime_deps, "Core runtime dependencies must remain zero in pyproject.toml")
 
     def test_pyproject_extended_urls(self):
-        """pyproject.toml [project.urls] must include Third-Party Licenses, Marketing Log, and LLM Ready."""
+        """pyproject.toml [project.urls] must include Third-Party Licenses and LLM Ready."""
         pyproject = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
         urls = pyproject.get("project", {}).get("urls", {})
         self.assertIn("Third-Party Licenses", urls)
-        self.assertIn("Marketing Log", urls)
+        self.assertNotIn("Marketing Log", urls)
         self.assertIn("LLM Ready", urls)
         self.assertTrue(urls["Third-Party Licenses"].endswith("THIRD_PARTY_LICENSES.md"))
-        self.assertTrue(urls["Marketing Log"].endswith("MARKETING-LOG.txt"))
         self.assertTrue(urls["LLM Ready"].endswith("llms.txt"))
 
     def test_pep639_license_files_metadata(self):
@@ -775,14 +763,10 @@ class TestMetadata(unittest.TestCase):
         self.assertEqual(self._pyproject_version(), "0.4.0")
 
     def test_changelog_and_marketing_log_recency(self):
-        """CHANGELOG.md and MARKETING-LOG.txt must contain 2026-10-02 Pfad A audit entries."""
+        """CHANGELOG.md must contain 2026-10-02 Pfad A audit entries."""
         changelog_content = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertIn("2026-10-02", changelog_content)
         self.assertIn("Pfad A Technische Hygiene", changelog_content)
-
-        mkt_content = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-        self.assertIn("2026-10-02", mkt_content)
-        self.assertIn("11. PFAD A REPOSITORY HYGIENE", mkt_content)
 
     def test_pyproject_keywords_saturation_and_alignment(self):
         """pyproject.toml keywords must contain 20 saturated discoverability topics."""
@@ -842,14 +826,10 @@ class TestMetadata(unittest.TestCase):
             self.assertEqual(0, result.returncode, f"stdout: {result.stdout}\nstderr: {result.stderr}")
 
     def test_marketing_log_and_changelog_pfad_b_recency(self):
-        """CHANGELOG.md and MARKETING-LOG.txt must record the 2026-10-18 Pfad B audit."""
+        """CHANGELOG.md must record the 2026-10-18 Pfad B audit."""
         changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertIn("2026-10-18", changelog)
         self.assertIn("Pfad B Marketing, Discoverability", changelog)
-
-        mkt = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-        self.assertIn("2026-10-18", mkt)
-        self.assertIn("12. PFAD B DISCOVERABILITY", mkt)
 
     def test_pfad_a_hygiene_20261031_recency(self):
         """CHANGELOG.md must record the 2026-10-31 Pfad A audit."""
