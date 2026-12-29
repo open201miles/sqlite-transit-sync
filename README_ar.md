@@ -4,14 +4,11 @@
 
 [![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Data path](https://img.shields.io/badge/data%20path-local%20SQLite%20%7C%20configured%20transit-informational.svg)](#)
 [![Execution context: Caller permissions](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Contributing: Guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -31,7 +28,7 @@
 1. [ملخص تنفيذي والهوية الأساسية](#what-is-sqlite-transit-sync)
 2. [طوبولوجيا البنية المعمارية المرئية والطبقات المنفصلة](#system-architecture-topology)
 3. [دورة حياة اللقطات والمزامنة من البداية إلى النهاية](#end-to-end-snapshot-synchronization-lifecycle)
-4. [الشخصيات المستهدفة واستعلامات تحسين محركات البحث عالية القصد](#marketing--target-personas)
+4. [الفئات المستهدفة](#marketing--target-personas)
 5. [السلوك المنفذ والقيود](#comparison-with-distributed-sql)
 6. [مصفوفة ثوابت الحوكمة ووقت التشغيل](#governance-runtime-invariants-matrix)
 7. [القدرات الأساسية والميزات المنفصلة](#what-it-provides)
@@ -228,7 +225,7 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. الفئات المستهدفة وعبارات البحث عالية القصد
+## 4. الفئات المستهدفة
 
 تم تصميم `sqlite-transit-sync` للأنظمة البيئية اللامركزية والوحدات النمطية، وهو يخاطب 4 شخصيات رئيسية من أصحاب المصلحة:
 
@@ -244,15 +241,6 @@ sequenceDiagram
 - **`[PERSONA-04]` مسؤولو الأمان والخصوصية والامتثال في المؤسسات:**
   - *التحدي:* تمنع متطلبات انعدام الثقة الصارمة المزامنة العرضية لبيانات الاعتماد والكائنات الثنائية غير المؤكدة والخدمات ذات الصلاحيات المرتفعة التي تعمل في الخلفية.
   - *الحل:* يتحقق الفحص المفعل افتراضياً من أنماط بيانات الاعتماد المكوّنة قبل النشر؛ وتتحقق تجزئة SHA-256 من سلامة اللقطة مقابل ملف البيان. يمكن تمكين مصادق HMAC يتم حقنه عبر واجهة برمجة التطبيقات لمصادقة المرسل. ترث العملية أذونات المستخدم الذي قام بتشغيلها.
-
-### عبارات البحث عالية القصد (ثنائية اللغة EN و DE)
-
-| فئة القصد | استعلامات البحث بالإنجليزية (EN) | مصطلحات البحث بالألمانية (DE) |
-|:---|:---|:---|
-| **المزامنة المحلية أولاً** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **السلامة وفحص أنماط الاعتماد المكوّنة** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **دمج الصفوف والتعارضات** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **البنية المعمارية المنفصلة** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
 
 ---
 

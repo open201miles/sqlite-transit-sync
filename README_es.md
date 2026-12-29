@@ -4,14 +4,11 @@
 
 [![CI](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/sqlite-transit-sync/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.4.0-blue.svg)](CHANGELOG.md)
-[![Tests](https://img.shields.io/badge/tests-164%20passed%20%7C%2043%20subtests%20%7C%20100%25%20green-brightgreen.svg)](#tests)
-[![Verified: 2026-10-31](https://img.shields.io/badge/verified-2026--10--31-blue.svg)](#tests)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-informational.svg)](#)
 [![Ruta de datos](https://img.shields.io/badge/ruta%20de%20datos-SQLite%20local%20%7C%20tr%C3%A1nsito%20configurado-informational.svg)](#)
 [![Execution context: Caller permissions](https://img.shields.io/badge/execution-caller%20permissions-informational.svg)](#governance-runtime-invariants-matrix)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Optional--HMAC-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20SLA-blue.svg)](SECURITY.md)
 [![Contributing: Guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -32,7 +29,7 @@
 1. [Resumen ejecutivo e identidad principal](#what-is-sqlite-transit-sync)
 2. [Topología visual de la arquitectura y capas desacopladas](#system-architecture-topology)
 3. [Ciclo de vida integral de instantáneas y sincronización](#end-to-end-snapshot-synchronization-lifecycle)
-4. [Perfiles de usuario objetivo y consultas SEO de alta intención](#marketing--target-personas)
+4. [Perfiles de usuario objetivo](#marketing--target-personas)
 5. [Comportamiento implementado y límites](#comparison-with-distributed-sql)
 6. [Matriz de gobernanza e invariantes de ejecución](#governance-runtime-invariants-matrix)
 7. [Capacidades básicas y funciones desacopladas](#what-it-provides)
@@ -234,7 +231,7 @@ sequenceDiagram
 
 <a id="marketing--target-personas"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
 <a id="4-target-personas--high-intent-seo-queries"></a>
-## 4. Perfiles de usuario objetivo y consultas SEO de alta intención
+## 4. Perfiles de usuario objetivo
 
 Diseñado para ecosistemas modulares y descentralizados, `sqlite-transit-sync` se dirige a cuatro perfiles principales de partes interesadas:
 
@@ -252,14 +249,6 @@ Diseñado para ecosistemas modulares y descentralizados, `sqlite-transit-sync` s
   - *Solución:* El análisis activado de forma predeterminada comprueba patrones de credenciales configurados antes de publicar; SHA-256 compara la integridad de la instantánea con el manifiesto. La aplicación puede configurar un autenticador HMAC inyectado mediante la API para autenticar al remitente. El proceso hereda los permisos de quien lo inicia.
 
 <a id="high-intent-search-queries-bilingual-en--de"></a>
-### Consultas de búsqueda de alta intención (bilingües EN y DE)
-
-| Categoría de intención | Consultas de búsqueda en inglés (EN) | Términos de búsqueda en alemán (DE) |
-|:---|:---|:---|
-| **Sincronización local primero** | `sqlite synchronization python zero-dependency`, `local-first database snapshot sync`, `offline sqlite multi-device sync` | `lokale datenbank synchronisation offline snapshots`, `sqlite abgleich python ohne abhängigkeiten`, `lokale datenbank replikation dateibasiert` |
-| **Integridad y análisis configurado de patrones de credenciales** | `configured credential-pattern scan sqlite sync`, `configured filesystem transit sqlite sync`, `optional hmac sqlite snapshot manifest` | `konfigurierter credential musterscan sqlite sync`, `dateipfad transit sqlite sync`, `optional hmac snapshot manifest` |
-| **Combinación a nivel de fila y conflictos** | `row level merge lww sqlite offline`, `sqlite last write wins schema drift tolerance`, `tombstone merge policy sqlite` | `row level merge lww sqlite offline`, `last-write-wins datenbank abgleich zeitstempel`, `schema drift toleranz sqlite merge` |
-| **Arquitectura desacoplada** | `sqlite multi-node sync without distributed sql`, `sqlite over syncthing without corruption`, `sqlite transit yard architecture` | `sqlite synchronisation ohne verteilten server`, `sqlite über cloud sync ohne datenbankkorruption`, `transit yard sqlite synchronisation` |
 
 ---
 
