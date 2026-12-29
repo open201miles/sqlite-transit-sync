@@ -151,15 +151,6 @@ for r in reports:
 cleanup_plan = sync.cleanup(keep_days=7, keep_per_node=10)
 ```
 
-## Recommended Search Phrases
-
-- `sqlite synchronization python zero-dependency`
-- `local-first database merge LWW`
-- `offline-first sqlite transit snapshot`
-- `sync-master companion db-transit`
-- `row-level last-write-wins sqlite merge`
-- `sqlite backup API transit manifest SHA-256`
-
 ## Repository & Ecosystem Links
 
 - **Projection contracts**: `PROJECTION_CONTRACTS.md` / `PROJECTION_CONTRACTS_de.md`
