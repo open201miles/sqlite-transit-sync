@@ -13,7 +13,6 @@
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -591,7 +590,6 @@ innerhalb dieses Zieldateisystems umbenannt; das Manifest folgt. Das Dateipaar i
 keine gemeinsame atomare Transaktion. Fehler beim privaten Aufräumen propagieren.
 Abstürze können private Arbeitsverzeichnisse hinterlassen; sichere physische
 Datenlöschung und automatische Bereinigung alter/fremder Artefakte werden nicht zugesagt.
-
 
 Das Abschalten ist eine legitime Option, wenn der Transit vollständig vertrauenswürdig ist:
 

@@ -13,7 +13,6 @@
 [![Third-Party License Inventory](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![License Inventory: Plain-Text Copy](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Marketing Log: Active](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -617,7 +616,6 @@ transit ничего не поступает.
 не образует единой атомарной транзакции. Ошибки очистки закрытой области распространяются дальше.
 Сбои могут оставлять закрытые рабочие каталоги; безопасное удаление данных или автоматическая
 очистка старых/сторонних артефактов не предусмотрены.
-
 
 **Отключить сканирование — допустимый выбор, а не обход защиты.** Если transit
 — это хранилище, которым вы управляете и которому доверяете (собственный

@@ -13,7 +13,6 @@
 [![Inventaire des licences tierces](https://img.shields.io/badge/third--party-license%20inventory-project%20record-informational.svg)](THIRD_PARTY_LICENSES.md)
 [![Inventaire des licences : copie texte brut](https://img.shields.io/badge/license%20inventory-plain--text%20copy-informational.svg)](THIRD_PARTY_LICENSES.txt)
 [![Attribution : NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Journal marketing : actif](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![Licence](https://img.shields.io/github/license/open201miles/sqlite-transit-sync)](LICENSE)
 [![Écosystème : ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Organisation fédératrice : open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
@@ -584,7 +583,6 @@ taille/hachage, puis renommés au sein de ce système de fichiers cible. Le mani
 la paire de fichiers ne constitue pas une transaction atomique unique. Les erreurs de
 nettoyage privé se propagent. Les plantages peuvent laisser des espaces de travail privés ;
 il n’y a pas d’effacement sécurisé ni de nettoyage automatique des artefacts historiques ou tiers.
-
 
 **Désactiver l’analyse est un choix légitime**, pas un contournement. Si votre transit est un
 emplacement de stockage que vous contrôlez et en qui vous avez confiance — votre propre serveur, un volume

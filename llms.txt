@@ -11,7 +11,6 @@
 - Security policy: `SECURITY.md` (Supported Versions 0.4.x, 48h SLA + 5 business days triage, GitHub private vulnerability reporting).
 - License, Attribution & Dependency/License Inventory: `LICENSE`, `NOTICE`, `THIRD_PARTY_LICENSES.md`, `THIRD_PARTY_LICENSES.txt` (project-maintained package-license records; not an independent audit or certification).
 - Contributing Guide: `CONTRIBUTING.md` (Bilingual guidelines, Invariants INV-LOCAL-01..INV-SLA-10, Quality Gates, § 521 BGB statutory notice).
-- Discoverability & Marketing: `MARKETING-LOG.txt` (target personas, bilingual search queries, project capabilities and limits).
 - Architecture: Local-First / Zero-Dependency / Snapshot-based Transit (Dual Mermaid diagrams & 10-point Invariants Matrix in README).
 - Invariants: INV-LOCAL-01 to INV-SLA-10 (local SQLite processing with a configured transit path, per-file snapshot publication, clean isolation, path containment, SHA-256 integrity and SQLite quick_check, configured credential-pattern scan, optional HMAC authentication, row-level merge, conservative retention, caller process permissions and security response policy).
 - Module Family: `dev-bricks/sync-master` companion (`sync.database`)
@@ -168,7 +167,6 @@ cleanup_plan = sync.cleanup(keep_days=7, keep_per_node=10)
 - **Synthetic recipes**: `tests/fixtures/projections/*.json`
 - **Repository**: [open201miles/sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync)
 - **License & Inventory**: `THIRD_PARTY_LICENSES.md` (MIT, Zero-Runtime-Dependencies)
-- **Marketing & Discoverability**: `MARKETING-LOG.txt` (personas, search queries, implemented behavior and limits)
 - **File Transport Companion**: [dev-bricks/sync-master](https://github.com/dev-bricks/sync-master)
 - **Ecosystem Catalog**: [open201miles/stacks](https://github.com/open201miles/stacks)
 - **Main Organization**: [dev-bricks](https://github.com/dev-bricks)

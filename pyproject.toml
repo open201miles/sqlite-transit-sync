@@ -65,7 +65,6 @@ Security = "https://github.com/open201miles/sqlite-transit-sync/blob/main/SECURI
 "Plain-Text License" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/LICENSE"
 "Third-Party Licenses" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.md"
 "Third-Party Licenses (Text)" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/THIRD_PARTY_LICENSES.txt"
-"Marketing Log" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/MARKETING-LOG.txt"
 "LLM Ready" = "https://github.com/open201miles/sqlite-transit-sync/blob/main/llms.txt"
 
 [project.optional-dependencies]
