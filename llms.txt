@@ -6,7 +6,7 @@
 - Version: 0.4.0
 - Documentation: `README.md` (English), `README_de.md` (German), `README_es.md` (Spanish), `README_fr.md` (French), `README_ja.md` (Japanese), `README_zh.md` (Simplified Chinese), `README_pt.md` (Portuguese), `README_ru.md` (Russian), `README_ar.md` (Arabic), `README_hi.md` (Hindi), and `README_bn.md` (Bengali).
 - Documentation languages checked: 2026-11-16
-- Module status: `development`; visibility projection: `public-candidate`; release gate: `LOCKED`.
+- Module status: `development`; visibility projection: `public`; release gate: `LOCKED`.
 - Metadata contract: `METADATA_CONTRACT.md` (version, status and verification authority).
 - Security policy: `SECURITY.md` (Supported Versions 0.4.x, 48h SLA + 5 business days triage, GitHub private vulnerability reporting).
 - License, Attribution & Dependency/License Inventory: `LICENSE`, `NOTICE`, `THIRD_PARTY_LICENSES.md`, `THIRD_PARTY_LICENSES.txt` (project-maintained package-license records; not an independent audit or certification).
