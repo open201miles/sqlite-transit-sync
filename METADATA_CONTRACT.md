@@ -22,8 +22,8 @@ Paket- oder Release-Versionen.
 ## Status und Sichtbarkeit
 
 `status: development` beschreibt den Entwicklungsstand der Modulquelle.
-`visibility: public-candidate` in der v2-Projektion beschreibt eine mögliche
-öffentliche Katalogsicht; es veröffentlicht oder aktiviert nichts. Die
+`visibility: public` in der v2-Projektion beschreibt, dass das Quell-Repository
+öffentlich ist; es gibt kein Release frei und aktiviert nichts. Die
 Freigabeachse ist unabhängig: `RELEASE_GATE.md` bleibt `LOCKED`, solange kein
 aktueller Gate-Nachweis und kein ausdrücklicher Sign-off vorliegen.
 

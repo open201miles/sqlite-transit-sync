@@ -10,8 +10,10 @@
 +------------------------------------------+
 ```
 
-`LOCKED` means that this repository must remain private. A passing local test
-or hygiene check does not publish, tag or change visibility. `UNLOCKED` may be
+`LOCKED` means that no release or tag is approved. It does not describe the
+visibility of the repository: that was cleared for publication on 2026-07-23
+(0.1.0, gate unlocked at that time), and the repository is public. A passing
+local test or hygiene check does not publish or tag anything. `UNLOCKED` may be
 written only after a current gate receipt and an explicit responsible-person
 sign-off.
 
