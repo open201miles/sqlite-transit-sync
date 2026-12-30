@@ -8,7 +8,7 @@ updated: "2026-08-22"
 reason_last_change: "Versionierte minimale Read-only-Projektionsverträge und Verifier"
 last_verified: "2026-08-22"
 release_status: "development"
-visibility: "public-candidate"
+visibility: "public"
 author: "Lukas Geiger / ellmos / BACH Contributors"
 anthropic_compatible: true
 description: |

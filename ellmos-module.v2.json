@@ -6,7 +6,7 @@
   "category": "sync",
   "kind": "library",
   "status": "active",
-  "visibility": "public-candidate",
+  "visibility": "public",
   "provides": [
     "sync.database",
     "sync.database.sqlite",
